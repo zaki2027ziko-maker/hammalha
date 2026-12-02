@@ -2,7 +2,7 @@
 // The Google Sheets endpoint is wired but gated behind LIVE_MODE.
 // Flip LIVE_MODE to true only after the owner approves real orders (launch).
 (function () {
-  var LIVE_MODE = false; // false = test mode (local log only). true = real orders to the Sheets log.
+  var LIVE_MODE = true; // false = test mode (local log only). true = real orders to the Sheets log.
   var ORDERS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzalrTd9fGccVcJWTU54x1RCXSAmZcTReWyBwgXy-6nGbYDQHjB7oBdXKnkt2sEKXRN/exec';
 
   var params = new URLSearchParams(location.search);
