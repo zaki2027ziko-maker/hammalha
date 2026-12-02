@@ -84,6 +84,16 @@
       </div>
     </div>
     <div class="card">
+      <img src="assets/p7_cover.png" alt="قصة مخصصة باسم وصورة طفلك">
+      <div class="body">
+        <h3>قصة مخصصة لحد بتحبه</h3>
+        <p>قصة مصوّرة بطلها ابنك أو بنتك أو حد من العيلة — هدية شخصية لحد بتحبه. اختار الستايل (صور حقيقية، 3D بنفس الأشخاص، كرتون) والثيم، ابعت الصور، واستلم PDF جاهز.</p>
+        <div class="price">١٠٠ جنيه</div>
+        <a class="btn" href="#order" data-product="p7">اطلبها</a>
+        <a href="p7.html" style="display:inline-block; margin-inline-start:10px; color:var(--blue);">تفاصيل أكتر ←</a>
+      </div>
+    </div>
+    <div class="card">
       <img src="assets/p3_cover.png" alt="حزمة التلوين والمهارات">
       <div class="body">
         <h3>حزمة التلوين والمهارات</h3>
@@ -160,7 +170,19 @@
         <option value="p1">كراسة الحروف العربية — ٣٩ جنيه</option>
         <option value="p2">حزمة الأرقام والعد — ٢٩ جنيه</option>
         <option value="p3">حزمة التلوين والمهارات — ٢٩ جنيه</option>
+        <option value="p7">قصة مخصصة باسم وصورة طفلك — ١٠٠ جنيه</option>
       </select>
+      <div id="p7-fields" style="display:none;">
+        <label>ستايل الرسوم:</label>
+        <select id="f-style" style="width:100%;padding:10px;margin:6px 0 14px;font-family:inherit;">
+          <option value="real">فوتورياليستك (شبه الصور الحقيقية)</option>
+          <option value="3d">ثلاثي الأبعاد (3D)</option>
+          <option value="cartoon">كرتون</option>
+        </select>
+        <label>ثيم القصة (اختياري — سيبه فاضي واحنا نقترح):</label>
+        <input id="f-theme" type="text" style="width:100%;padding:10px;margin:6px 0 6px;font-family:inherit;">
+        <p class="note" style="color:var(--gray);font-size:14px;">بعد تسجيل الطلب هنكلمك على واتساب تبعت ٢–٣ صور واضحة لوش طفلك.</p>
+      </div>
       <label>الاسم:</label>
       <input id="f-name" type="text" style="width:100%;padding:10px;margin:6px 0 14px;font-family:inherit;" required>
       <label>رقم الواتساب:</label>

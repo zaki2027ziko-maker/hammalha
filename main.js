@@ -11,15 +11,20 @@
   var msg = document.getElementById('form-msg');
 
   document.querySelectorAll('[data-product]').forEach(function (a) {
-    a.addEventListener('click', function () { select.value = a.dataset.product; });
+    a.addEventListener('click', function () { select.value = a.dataset.product; toggleP7(); });
   });
+
+  // p7 (personalized storybook) needs style + theme fields; show them only when p7 is picked.
+  var p7Fields = document.getElementById('p7-fields');
+  function toggleP7() { if (p7Fields) p7Fields.style.display = (select.value === 'p7') ? 'block' : 'none'; }
+  select.addEventListener('change', toggleP7);
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var name = document.getElementById('f-name').value.trim();
     var phone = document.getElementById('f-phone').value.trim();
     if (!name || !phone) { msg.textContent = 'من فضلك املأ الاسم ورقم الواتساب.'; return; }
-    var PRICES = { bundle: 89, p1: 39, p2: 29, p3: 29 };
+    var PRICES = { bundle: 89, p1: 39, p2: 29, p3: 29, p7: 100 };
     var PROMOS = { 'جربتها': { products: ['bundle'], off: 10 }, 'الافتتاح': { products: ['p1', 'p2', 'p3', 'bundle'], off: 5 } };
     var promo = document.getElementById('f-promo').value.trim();
     var promoMsg = document.getElementById('promo-msg');
@@ -35,6 +40,12 @@
       }
     }
     var order = { product: select.value, name: name, phone: phone, promo: applied, price_after: finalPrice, at: new Date().toISOString(), mode: LIVE_MODE ? 'live' : 'test' };
+    var style = '', theme = '';
+    if (select.value === 'p7') {
+      style = (document.getElementById('f-style') || {}).value || '';
+      theme = ((document.getElementById('f-theme') || {}).value || '').trim();
+      order.style = style; order.theme = theme;
+    }
 
     if (!LIVE_MODE) {
       // TEST MODE: log locally only. Real submission activates after launch approval.
@@ -51,7 +62,7 @@
     fetch(ORDERS_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain' }, // simple request: avoids CORS preflight with Apps Script
-      body: JSON.stringify({ name: name, phone: phone, product: select.value, promo: applied, price_after: finalPrice, source: 'site' })
+      body: JSON.stringify({ name: name, phone: phone, product: select.value, promo: applied, price_after: finalPrice, style: style, theme: theme, source: 'site' })
     }).then(function () {
       // Apps Script replies with a redirect we can't read cross-origin; a resolved promise = delivered.
       msg.textContent = 'تم تسجيل طلبك بنجاح. هيوصلك تأكيد على واتساب قريب.';
