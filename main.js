@@ -24,8 +24,8 @@
     var name = document.getElementById('f-name').value.trim();
     var phone = document.getElementById('f-phone').value.trim();
     if (!name || !phone) { msg.textContent = 'من فضلك املأ الاسم ورقم الواتساب.'; return; }
-    var PRICES = { bundle: 89, p1: 39, p2: 29, p3: 29, p7: 100 };
-    var PROMOS = { 'جربتها': { products: ['bundle'], off: 10 }, 'الافتتاح': { products: ['p1', 'p2', 'p3', 'bundle'], off: 5 } };
+    var PRICES = { bundle: 89, p1: 39, p2: 29, p3: 29, p7: 100, b1: 29, b2: 29, b3: 29, b4: 29, b5: 29, b6: 29, b7: 29, b8: 29, bpack: 149, plan: 19, kit: 49, teach: 29 };
+    var PROMOS = { 'جربتها': { products: ['bundle'], off: 10 }, 'الافتتاح': { products: ['p1', 'p2', 'p3', 'bundle', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'bpack', 'plan', 'kit', 'teach'], off: 5 } };
     var promo = document.getElementById('f-promo').value.trim();
     var promoMsg = document.getElementById('promo-msg');
     var finalPrice = PRICES[select.value];
