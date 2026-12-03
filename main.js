@@ -10,6 +10,8 @@
   var select = document.getElementById('f-product');
   var msg = document.getElementById('form-msg');
 
+  var qp = new URLSearchParams(location.search).get('p');
+  if (qp && select.querySelector('option[value=\'' + qp + '\']')) { select.value = qp; }
   document.querySelectorAll('[data-product]').forEach(function (a) {
     a.addEventListener('click', function () { select.value = a.dataset.product; toggleP7(); });
   });
@@ -24,8 +26,8 @@
     var name = document.getElementById('f-name').value.trim();
     var phone = document.getElementById('f-phone').value.trim();
     if (!name || !phone) { msg.textContent = 'من فضلك املأ الاسم ورقم الواتساب.'; return; }
-    var PRICES = { bundle: 89, p1: 39, p2: 29, p3: 29, p7: 100, b1: 29, b2: 29, b3: 29, b4: 29, b5: 29, b6: 29, b7: 29, b8: 29, bpack: 149, plan: 19, kit: 49, teach: 29 };
-    var PROMOS = { 'جربتها': { products: ['bundle'], off: 10 }, 'الافتتاح': { products: ['p1', 'p2', 'p3', 'bundle', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'bpack', 'plan', 'kit', 'teach'], off: 5 } };
+    var PRICES = { bundle: 89, p1: 39, p2: 29, p3: 29, p7: 100, b1: 29, b2: 29, b3: 29, b4: 29, b5: 29, b6: 29, b7: 29, b8: 29, bpack: 149, plan: 19, kit: 49, teach: 29, t1: 39, t2: 49, t3: 29, t4: 19, t5: 39, t6: 29, tbundle: 99, s1: 19, s2: 39, s3: 39, s4: 29, g1sharh: 29, g1ws: 19, g1bank: 29, g1rev: 29, g1pack: 89, g3sharh: 29, g3ws: 19, g3bank: 29, g3rev: 29, g3pack: 89, g5sharh: 29, g5ws: 19, g5bank: 29, g5rev: 29, g5pack: 89 };
+    var PROMOS = { 'جربتها': { products: ['bundle'], off: 10 }, 'الافتتاح': { products: ['p1', 'p2', 'p3', 'bundle', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'bpack', 'plan', 'kit', 'teach', 't1', 't2', 't3', 't4', 't5', 't6', 'tbundle', 's1', 's2', 's3', 's4', 'g1sharh', 'g1ws', 'g1bank', 'g1rev', 'g1pack', 'g3sharh', 'g3ws', 'g3bank', 'g3rev', 'g3pack', 'g5sharh', 'g5ws', 'g5bank', 'g5rev', 'g5pack'], off: 5 } };
     var promo = document.getElementById('f-promo').value.trim();
     var promoMsg = document.getElementById('promo-msg');
     var finalPrice = PRICES[select.value];
