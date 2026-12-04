@@ -13,7 +13,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="store.css">
 </head>
 <body>
 <div class="sale-bar">أرخص وأقل سعر في مصر — تبدأ من 10 جنيه</div>
@@ -32,6 +31,7 @@
       <a href="#all">كل الخدمات</a>
       <a href="#how">إزاي بيشتغل</a>
       <a href="#faq">أسئلة شائعة</a>
+      <a href="#order">اطلب</a>
       <a href="#contact">تواصل</a>
     </nav>
   </div>
@@ -529,6 +529,194 @@
     </ul>
   </div>
 </section>
+
+<section id="order">
+  <h2>اطلب دلوقتي</h2>
+  <p class="sub">اختار الخدمة واكتب اسمك ورقم واتسابك، وهنبعتلك الطلب على واتساب لتأكيد الدفع والتسليم في نفس اليوم</p>
+  <div class="wrap" style="max-width:560px">
+    <form id="order-form" class="order-form">
+      <label for="f-product">الخدمة أو المنتج:</label>
+      <select id="f-product" required>
+        <optgroup label="منتجات">
+          <option value="كراسة الحروف العربية" data-price="15">كراسة الحروف العربية — 15 جنيه</option>
+          <option value="حزمة الأرقام والعد" data-price="15">حزمة الأرقام والعد — 15 جنيه</option>
+          <option value="حزمة التلوين والمهارات" data-price="15">حزمة التلوين والمهارات — 15 جنيه</option>
+          <option value="قصة مخصصة باسم وصورة طفلك" data-price="30">قصة مخصصة باسم وصورة طفلك — 30 جنيه</option>
+        </optgroup>
+        <optgroup label="للمدرسين">
+          <option value="حقيبة المعلم الكاملة" data-price="45">حقيبة المعلم الكاملة — 45 جنيه</option>
+          <option value="مكتبة البرومبتات الكاملة" data-price="45">مكتبة البرومبتات الكاملة — 45 جنيه</option>
+        </optgroup>
+        <optgroup label="باكدجات المناهج">
+          <option value="باكدج رياضيات الصف الأول" data-price="45">باكدج رياضيات الصف الأول — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الثاني" data-price="45">باكدج رياضيات الصف الثاني — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الثالث" data-price="45">باكدج رياضيات الصف الثالث — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الخامس" data-price="45">باكدج رياضيات الصف الخامس — 45 جنيه</option>
+          <option value="باكدج لغة عربية الصف الأول" data-price="45">باكدج لغة عربية الصف الأول — 45 جنيه</option>
+          <option value="باكدج لغة عربية الصف الثالث" data-price="45">باكدج لغة عربية الصف الثالث — 45 جنيه</option>
+          <option value="باكدج لغة عربية الصف الخامس" data-price="45">باكدج لغة عربية الصف الخامس — 45 جنيه</option>
+          <option value="باكدج علوم الصف الثالث" data-price="45">باكدج علوم الصف الثالث — 45 جنيه</option>
+          <option value="باكدج علوم الصف الخامس" data-price="45">باكدج علوم الصف الخامس — 45 جنيه</option>
+          <option value="باكدج اكتشف الصف الأول" data-price="45">باكدج اكتشف الصف الأول — 45 جنيه</option>
+          <option value="باكدج Math بالإنجليزي الصف الأول" data-price="45">باكدج Math بالإنجليزي الصف الأول — 45 جنيه</option>
+          <option value="باكدج Math بالإنجليزي الصف الثالث" data-price="45">باكدج Math بالإنجليزي الصف الثالث — 45 جنيه</option>
+          <option value="باكدج Math بالإنجليزي الصف الخامس" data-price="45">باكدج Math بالإنجليزي الصف الخامس — 45 جنيه</option>
+        </optgroup>
+        <optgroup label="خدماتنا الجديدة">
+          <option value="تفريغ صوت أو فيديو لمكتوب" data-price="10">تفريغ صوت أو فيديو لمكتوب — 10 جنيه</option>
+          <option value="ترجمة عربي ↔ إنجليزي" data-price="10">ترجمة عربي ↔ إنجليزي — 10 جنيه</option>
+          <option value="تجميع صورك في ملف PDF منظم" data-price="10">تجميع صورك في ملف PDF منظم — 10 جنيه</option>
+          <option value="وصف منتجات لمتجرك" data-price="10">وصف منتجات لمتجرك — 10 جنيه</option>
+          <option value="تلخيص كتاب أو محاضرة أو فيديو في نقاط" data-price="10">تلخيص كتاب أو محاضرة أو فيديو في نقاط — 10 جنيه</option>
+          <option value="تصحيح وتدقيق لغوي للنصوص" data-price="10">تصحيح وتدقيق لغوي للنصوص — 10 جنيه</option>
+          <option value="صفحة سوشيال كاملة: غلاف وصورة وبايو" data-price="10">صفحة سوشيال كاملة: غلاف وصورة وبايو — 10 جنيه</option>
+          <option value="نص إعلان ممول جاهز" data-price="10">نص إعلان ممول جاهز — 10 جنيه</option>
+          <option value="تصميم 5 بوستات أو إعلانات سوشيال" data-price="20">تصميم 5 بوستات أو إعلانات سوشيال — 20 جنيه</option>
+          <option value="ملف Excel لحساباتك بمعادلات جاهزة" data-price="20">ملف Excel لحساباتك بمعادلات جاهزة — 20 جنيه</option>
+          <option value="عرض تقديمي PowerPoint جاهز" data-price="20">عرض تقديمي PowerPoint جاهز — 20 جنيه</option>
+          <option value="لوجو وشعار لمشروعك" data-price="20">لوجو وشعار لمشروعك — 20 جنيه</option>
+          <option value="خطة محتوى شهرية 30 بوست" data-price="20">خطة محتوى شهرية 30 بوست — 20 جنيه</option>
+          <option value="إنفوجرافيك لموضوع" data-price="20">إنفوجرافيك لموضوع — 20 جنيه</option>
+          <option value="تحويل فيديو طويل لـ5 ريلز أو شورتات" data-price="20">تحويل فيديو طويل لـ5 ريلز أو شورتات — 20 جنيه</option>
+          <option value="دبلجة فيديو بصوت عربي مصري" data-price="25">دبلجة فيديو بصوت عربي مصري — 25 جنيه</option>
+        </optgroup>
+        <optgroup label="خدماتنا (٥٣ خدمة)">
+          <optgroup label="— تصميم وإعلانات">
+          <option value="svc37" data-price="حسب الاتفاق">إعلانات وبوسترات — السعر حسب الاتفاق</option>
+          <option value="svc38" data-price="حسب الاتفاق">شعارات وهوية للمشاريع الصغيرة — السعر حسب الاتفاق</option>
+          <option value="svc39" data-price="حسب الاتفاق">صور مصغرة ليوتيوب وأغلفة — السعر حسب الاتفاق</option>
+          <option value="svc40" data-price="حسب الاتفاق">قوالب جاهزة — السعر حسب الاتفاق</option>
+          <option value="svc41" data-price="حسب الاتفاق">ستيكرز واتساب — السعر حسب الاتفاق</option>
+          <option value="svc42" data-price="حسب الاتفاق">كروت شخصية وقوائم أسعار ومنيو — السعر حسب الاتفاق</option>
+          <option value="svc43" data-price="حسب الاتفاق">شهادات وإنفوجرافيك — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— فيديو وصوت">
+          <option value="svc44" data-price="حسب الاتفاق">فيديوهات قصيرة وريلز — السعر حسب الاتفاق</option>
+          <option value="svc45" data-price="حسب الاتفاق">فيديو تهنئة وعيد ميلاد — السعر حسب الاتفاق</option>
+          <option value="svc46" data-price="حسب الاتفاق">تعليق صوتي بالعربي — السعر حسب الاتفاق</option>
+          <option value="svc47" data-price="حسب الاتفاق">دبلجة وترجمة فيديو للعربي — السعر حسب الاتفاق</option>
+          <option value="svc48" data-price="حسب الاتفاق">ترجمة نصية للفيديو — السعر حسب الاتفاق</option>
+          <option value="svc49" data-price="حسب الاتفاق">مونتاج وتحسين فيديو — السعر حسب الاتفاق</option>
+          <option value="svc50" data-price="حسب الاتفاق">تفريغ صوتي إلى نص — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— صور ودعوات">
+          <option value="svc51" data-price="حسب الاتفاق">تعديل وتجميل الصور — السعر حسب الاتفاق</option>
+          <option value="svc52" data-price="حسب الاتفاق">ترميم الصور القديمة — السعر حسب الاتفاق</option>
+          <option value="svc53" data-price="حسب الاتفاق">دعوات رقمية للأفراح والمناسبات — السعر حسب الاتفاق</option>
+          <option value="svc54" data-price="حسب الاتفاق">كروت تهنئة بالأسماء — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— كتابة ومحتوى">
+          <option value="svc55" data-price="حسب الاتفاق">كتب وقصص أطفال مصورة — السعر حسب الاتفاق</option>
+          <option value="svc56" data-price="حسب الاتفاق">كتابة محتوى منشورات — السعر حسب الاتفاق</option>
+          <option value="svc57" data-price="حسب الاتفاق">وصف منتجات للمتاجر — السعر حسب الاتفاق</option>
+          <option value="svc58" data-price="حسب الاتفاق">ترجمة نصوص عربي وإنجليزي — السعر حسب الاتفاق</option>
+          <option value="svc59" data-price="حسب الاتفاق">تدقيق لغوي وتحرير — السعر حسب الاتفاق</option>
+          <option value="svc60" data-price="حسب الاتفاق">كتابة سيرة ذاتية احترافية — السعر حسب الاتفاق</option>
+          <option value="svc61" data-price="حسب الاتفاق">بروفايل لينكدإن — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— تعليم وملفات">
+          <option value="svc62" data-price="حسب الاتفاق">أوراق عمل وملخصات للمدرسين والطلاب — السعر حسب الاتفاق</option>
+          <option value="svc63" data-price="حسب الاتفاق">عروض تقديمية — السعر حسب الاتفاق</option>
+          <option value="svc64" data-price="حسب الاتفاق">جداول وقوالب إكسل وشيتس — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— منتجات رقمية جاهزة">
+          <option value="svc65" data-price="حسب الاتفاق">كتب أنشطة وتلوين للأطفال — السعر حسب الاتفاق</option>
+          <option value="svc66" data-price="حسب الاتفاق">حزم أوراق عمل جاهزة — السعر حسب الاتفاق</option>
+          <option value="svc67" data-price="حسب الاتفاق">حزم برومبتات بالعربي — السعر حسب الاتفاق</option>
+          <option value="svc68" data-price="حسب الاتفاق">حزم قوالب بوستات وقصص — السعر حسب الاتفاق</option>
+          <option value="svc69" data-price="حسب الاتفاق">خطة محتوى شهرية — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— نصوص إعلانية ومبيعات">
+          <option value="svc70" data-price="حسب الاتفاق">نصوص إعلانية — السعر حسب الاتفاق</option>
+          <option value="svc71" data-price="حسب الاتفاق">سكربت فيديو — السعر حسب الاتفاق</option>
+          <option value="svc72" data-price="حسب الاتفاق">ردود جاهزة لواتساب بيزنس — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— إدارة السوشيال ميديا">
+          <option value="svc73" data-price="حسب الاتفاق">خطة محتوى وجدول نشر — السعر حسب الاتفاق</option>
+          <option value="svc74" data-price="حسب الاتفاق">تصميم منشورات وقصص — السعر حسب الاتفاق</option>
+          <option value="svc75" data-price="حسب الاتفاق">كتابة كابشنز وهاشتاجات — السعر حسب الاتفاق</option>
+          <option value="svc76" data-price="حسب الاتفاق">تجهيز المنشورات للجدولة — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— أعمال مكتبية وبيانات">
+          <option value="svc77" data-price="حسب الاتفاق">إدخال وتنظيم بيانات — السعر حسب الاتفاق</option>
+          <option value="svc78" data-price="حسب الاتفاق">تحويل وتنسيق ملفات — السعر حسب الاتفاق</option>
+          <option value="svc79" data-price="حسب الاتفاق">رسائل وإيميلات رسمية — السعر حسب الاتفاق</option>
+          <option value="svc80" data-price="حسب الاتفاق">تلخيص مستندات وأبحاث — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— صفحات ويب بسيطة">
+          <option value="svc81" data-price="حسب الاتفاق">صفحة تعريفية لنشاطك — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— بحث وتعليم">
+          <option value="svc82" data-price="حسب الاتفاق">تقارير وأبحاث مبسطة — السعر حسب الاتفاق</option>
+          <option value="svc83" data-price="حسب الاتفاق">شرح دروس ومراجعات — السعر حسب الاتفاق</option>
+          <option value="svc84" data-price="حسب الاتفاق">تحضير دروس وخطط تعليمية — السعر حسب الاتفاق</option>
+          <option value="svc85" data-price="حسب الاتفاق">خطط عمل ودراسات جدوى مبسطة — السعر حسب الاتفاق</option>
+          </optgroup>
+          <optgroup label="— أتمتة وأدوات">
+          <option value="svc86" data-price="حسب الاتفاق">معادلات إكسل وجداول ذكية — السعر حسب الاتفاق</option>
+          <option value="svc87" data-price="حسب الاتفاق">سكربتات صغيرة وأتمتة مهام — السعر حسب الاتفاق</option>
+          <option value="svc88" data-price="حسب الاتفاق">صفحة منيو وكود QR — السعر حسب الاتفاق</option>
+          <option value="svc89" data-price="حسب الاتفاق">محتوى ثنائي اللغة — السعر حسب الاتفاق</option>
+          </optgroup>
+      </select>
+      <div id="p7-fields" style="display:none">
+        <label for="f-style">ستايل الرسوم:</label>
+        <select id="f-style">
+          <option value="real">فوتورياليستك (شبه الصور الحقيقية)</option>
+          <option value="3d">ثلاثي الأبعاد (3D)</option>
+          <option value="cartoon">كرتون</option>
+        </select>
+        <label for="f-theme">ثيم القصة (اختياري — سيبه فاضي واحنا نقترح):</label>
+        <input id="f-theme" type="text">
+        <p class="note">بعد الطلب هنكلمك على واتساب تبعت ٢–٣ صور واضحة لوش طفلك.</p>
+      </div>
+      <label for="f-name">الاسم:</label>
+      <input id="f-name" type="text" required autocomplete="name">
+      <label for="f-phone">رقم التليفون (واتساب):</label>
+      <input id="f-phone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="01xxxxxxxxx">
+      <label for="f-promo">كود الخصم (اختياري):</label>
+      <input id="f-promo" type="text">
+      <button class="btn" type="submit">سجّل الطلب</button>
+      <p class="note" id="form-msg"></p>
+    </form>
+  </div>
+</section>
+
+<script>
+(function () {
+  var WA = 'https://wa.me/201210252512?text=';
+  var form = document.getElementById('order-form');
+  var select = document.getElementById('f-product');
+  var p7 = document.getElementById('p7-fields');
+  var msg = document.getElementById('form-msg');
+  function toggleP7() { p7.style.display = select.value.indexOf('قصة مخصصة') === 0 ? 'block' : 'none'; }
+  select.addEventListener('change', toggleP7);
+  toggleP7();
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var phone = document.getElementById('f-phone').value.trim();
+    if (!name || !phone) { msg.textContent = 'من فضلك املأ الاسم ورقم الواتساب.'; return; }
+    var opt = select.options[select.selectedIndex];
+    var price = opt.getAttribute('data-price') || '';
+    var lines = ['طلب جديد من موقع حمّلها'];
+    lines.push('الخدمة: ' + opt.text.split(' — ')[0]);
+    lines.push('السعر: ' + (price === 'حسب الاتفاق' ? 'حسب الاتفاق' : price + ' جنيه'));
+    lines.push('الاسم: ' + name);
+    lines.push('واتساب: ' + phone);
+    var promo = document.getElementById('f-promo').value.trim();
+    if (promo) lines.push('كود الخصم: ' + promo);
+    if (select.value.indexOf('قصة مخصصة') === 0) {
+      var st = document.getElementById('f-style');
+      var th = document.getElementById('f-theme').value.trim();
+      lines.push('ستايل الرسوم: ' + st.options[st.selectedIndex].text);
+      if (th) lines.push('ثيم القصة: ' + th);
+    }
+    msg.textContent = 'بنفتح واتساب برسالة فيها طلبك — ابعت الرسالة وهنأكد معاك.';
+    window.open(WA + encodeURIComponent(lines.join('\n')), '_blank');
+  });
+})();
+</script>
 
 <section id="how">
   <h2>إزاي بيشتغل</h2>
