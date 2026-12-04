@@ -5,6 +5,7 @@
   var LIVE_MODE = true; // false = test mode (local log only). true = real orders to the Sheets log.
   var ORDERS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzalrTd9fGccVcJWTU54x1RCXSAmZcTReWyBwgXy-6nGbYDQHjB7oBdXKnkt2sEKXRN/exec';
 
+  var PROMO_ENABLED = false; // flat 15 EGP pricing: codes kept in code, switched off (owner decision Dec 4)
   var params = new URLSearchParams(location.search);
   var form = document.getElementById('order-form');
   var select = document.getElementById('f-product');
@@ -32,7 +33,9 @@
     var promoMsg = document.getElementById('promo-msg');
     var finalPrice = PRICES[select.value];
     var applied = '';
-    if (promo) {
+    if (promo && !PROMO_ENABLED) {
+      promoMsg.textContent = 'الكود مش مفعّل حاليًا. اتسجل الطلب بالسعر العادي.';
+    } else if (promo) {
       var p = PROMOS[promo];
       if (p && p.products.indexOf(select.value) !== -1) {
         finalPrice -= p.off; applied = promo;
