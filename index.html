@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="store.css?v=2">
 </head>
 <body>
-<div class="sale-bar">أرخص وأقل سعر في مصر — تبدأ من 10 جنيه</div>
+<div class="sale-bar">أسعار تبدأ من 10 جنيه — والطلب على واتساب</div>
 
 <header>
   <div class="wrap">
@@ -82,7 +82,7 @@
         <img src="assets/p7_cover.png" alt="قصة مخصصة باسم وصورة طفلك" loading="lazy">
         <div class="body">
           <h3>قصة مخصصة باسم وصورة طفلك</h3>
-          <p>قصة قصيرة باسم طفلك وصورته، جاهزة للطباعة في البيت.</p>
+          <p>قصة قصيرة باسم طفلك وصورته، رسوم مصنوعة بالذكاء الاصطناعي، جاهزة للطباعة في البيت.</p>
           <div class="price">30 جنيه</div>
           <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%82%D8%B5%D8%A9%20%D9%85%D8%AE%D8%B5%D8%B5%D8%A9%20%D8%A8%D8%A7%D8%B3%D9%85%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B7%D9%81%D9%84%D9%83">اطلبها</a>
           <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%82%D8%B5%D8%A9%20%D9%85%D8%AE%D8%B5%D8%B5%D8%A9%20%D8%A8%D8%A7%D8%B3%D9%85%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B7%D9%81%D9%84%D9%83">تفاصيل أكتر ←</a>
@@ -122,7 +122,7 @@
         <img src="assets/bpack_cover.png" alt="مكتبة البرومبتات الكاملة" loading="lazy">
         <div class="body">
           <h3>مكتبة البرومبتات الكاملة</h3>
-          <p>٨ حزم و١٧٠ برومبت مجرب لكل المجالات.</p>
+          <p>٨ حزم و١٧٠ برومبت جاهز للاستخدام لكل المجالات.</p>
           <div class="price">45 جنيه <small>120 جنيه</small></div>
           <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">اطلبها</a>
           <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">تفاصيل أكتر ←</a>
@@ -670,6 +670,11 @@
         <label for="f-theme">ثيم القصة (اختياري — سيبه فاضي واحنا نقترح):</label>
         <input id="f-theme" type="text">
         <p class="note">بعد الطلب هنكلمك على واتساب تبعت ٢–٣ صور واضحة لوش طفلك.</p>
+        <div style="border:2px solid #0F766E;border-radius:10px;padding:10px 12px;margin:10px 0;text-align:start">
+          <p style="margin:0 0 8px;font-weight:700">إقرار إلزامي قبل طلب القصة</p>
+          <p class="note" style="margin:0 0 8px;line-height:1.8">الصور لازم تكون بتاعتك أو لطفل أنت ولي أمره. بتستخدم لإنتاج القصة بس، ومش بنستقبل صور أطفال مش بتوعك، والصور بتتحذف بعد التسليم بـ٣٠ يوم.</p>
+          <label for="f-consent" style="display:flex;gap:8px;align-items:flex-start;font-weight:700;line-height:1.7"><input type="checkbox" id="f-consent" style="margin-top:5px;width:20px;height:20px;flex:0 0 auto"><span>أوافق على الإقرار ده</span></label>
+        </div>
       </div>
       <label for="f-name">الاسم:</label>
       <input id="f-name" type="text" required autocomplete="name">
@@ -708,10 +713,12 @@
     var promo = document.getElementById('f-promo').value.trim();
     if (promo) lines.push('كود الخصم: ' + promo);
     if (select.value.indexOf('قصة مخصصة') === 0) {
+      if (!document.getElementById('f-consent').checked) { msg.textContent = 'لازم توافق على إقرار الصور قبل طلب القصة.'; return; }
       var st = document.getElementById('f-style');
       var th = document.getElementById('f-theme').value.trim();
       lines.push('ستايل الرسوم: ' + st.options[st.selectedIndex].text);
       if (th) lines.push('ثيم القصة: ' + th);
+      lines.push('إقرار الصور: موافق — الصور بتاعتي أو لطفل أنا ولي أمره، وتتحذف بعد التسليم بـ٣٠ يوم');
     }
     msg.textContent = 'بنفتح واتساب برسالة فيها طلبك — ابعت الرسالة وهنأكد معاك.';
     window.open(WA + encodeURIComponent(lines.join('\n')), '_blank');
@@ -737,13 +744,15 @@
     <details><summary>ينفع للحضانات والمدارس؟</summary><p>النسخة دي للاستخدام البيتي. لو حضانة أو مدرسة عايزة رخصة استخدام جماعي، كلمنا.</p></details>
     <details><summary>طرق الدفع إيه؟</summary><p>فودافون كاش حاليًا على 01210252512.</p></details>
     <details><summary>لو الملف فيه مشكلة؟</summary><p>كلمنا على واتساب وإما نصلحهالك أو نرجعلك فلوسك.</p></details>
+    <details><summary>القصة المخصصة نظامها إيه؟</summary><p>الرسوم فيها مصنوعة بالذكاء الاصطناعي من صورك. لازم تكون ولي أمر الطفل اللي في الصور أو صاحب حق فيها، والصور بتتحذف بعد التسليم بـ٣٠ يوم.</p></details>
+    <details><summary>الملفات دي تابعة للوزارة؟</summary><p>لأ. كل المواد تعليمية مستقلة، مش تابعة لوزارة التربية والتعليم.</p></details>
   </div>
 </section>
 
 <section id="about">
   <h2>مين إحنا؟</h2>
   <div class="wrap" style="max-width:640px;text-align:center">
-    <p>حمّلها مشروع مصري صغير بيحب يشوف الأطفال بيتعلموا عربي وهما مبسوطين. بنصمم كل صفحة بإيدنا، وبنجربها، وبعدها بنحطها بين إيديكم بسعر بسيط. وبنعمل خدمات إبداعية لأصحاب المشاريع الصغيرة بنفس الفكرة: شغل نضيف بسعر في المتناول.</p>
+    <p>حمّلها مشروع مصري صغير بيحب يشوف الأطفال بيتعلموا عربي وهما مبسوطين. صفحاتنا جاهزة للطباعة، وبنحطها بين إيديكم بسعر بسيط. وبنعمل خدمات إبداعية لأصحاب المشاريع الصغيرة بنفس الفكرة: شغل نضيف بسعر في المتناول.</p>
   </div>
 </section>
 
@@ -759,6 +768,7 @@
 
 <footer>
   <p>حمّلها — منتجات رقمية وخدمات إبداعية. الطلب على واتساب 01210252512 · الدفع فودافون كاش.</p>
+  <p style="font-size:14px;line-height:1.8;margin:10px 0 0">مواد تعليمية مستقلة غير تابعة لوزارة التربية والتعليم.</p>
   <p class="note" style="color:#bdbdbd">الأسعار محدّثة يوم 4 ديسمبر 2026.</p>
 </footer>
 </body>
