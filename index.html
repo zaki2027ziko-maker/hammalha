@@ -3,55 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>حمّلها — منتجات تعليمية للأطفال جاهزة للطباعة</title>
-<meta name="description" content="كراسات وحزم تعليمية عربية للأطفال من ٣ إلى ٦ سنوات: حروف، أرقام، تلوين ومهارات. حمّلها واطبعها في البيت.">
-<!-- TODO before launch: set canonical + og:url to the real domain (domain purchase needs his approval) -->
+<title>حمّلها — منتجات تعليمية للأطفال وخدمات إبداعية</title>
+<meta name="description" content="كراسات وحزم تعليمية عربية للأطفال من ٣ إلى ٦ سنوات، وخدمات إبداعية لمشروعك. أسعار تبدأ من 10 جنيه.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="حمّلها — منتجات تعليمية للأطفال جاهزة للطباعة">
-<meta property="og:description" content="كراسات وحزم تعليمية عربية للأطفال من ٣ إلى ٦ سنوات: حروف، أرقام، تلوين ومهارات. اطبعها في البيت.">
+<meta property="og:title" content="حمّلها — منتجات تعليمية وخدمات إبداعية">
+<meta property="og:description" content="منتجات تعليمية رقمية للأطفال وخدمات إبداعية بأسعار بسيطة.">
 <meta property="og:image" content="assets/logo.png">
 <meta property="og:locale" content="ar_EG">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "حمّلها",
-  "description": "متجر منتجات تعليمية رقمية عربية للأطفال من ٣ إلى ٦ سنوات",
-  "logo": "assets/logo.png"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "الملف بيوصل إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "على واتساب أو الإيميل بعد ما نتأكد من الدفع، عادة في نفس اليوم."}},
-    {"@type": "Question", "name": "أقدر أطبعه كام مرة؟", "acceptedAnswer": {"@type": "Answer", "text": "زي ما تحب لأولادك في البيت. الملف ليك شخصيًا، وممنوع إعادة بيعه أو نشره."}},
-    {"@type": "Question", "name": "ينفع للحضانات والمدارس؟", "acceptedAnswer": {"@type": "Answer", "text": "النسخة دي للاستخدام البيتي. لو حضانة أو مدرسة عايزة رخصة استخدام جماعي، كلمنا."}},
-    {"@type": "Question", "name": "طرق الدفع إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "فودافون كاش حاليًا. بنشتغل على إضافة طرق تانية قريب."}},
-    {"@type": "Question", "name": "لو الملف فيه مشكلة؟", "acceptedAnswer": {"@type": "Answer", "text": "كلمنا على واتساب وإما نصلحهالك أو نرجعلك فلوسك."}}
-  ]
-}
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="store.css">
 </head>
 <body>
-<div class="sale-bar" style="background:#0F766E;color:#fff;text-align:center;padding:10px 12px;font-weight:700;font-size:16px;line-height:1.6;">أرخص وأقل سعر في مصر — 15 جنيه</div>
-
+<div class="sale-bar">أرخص وأقل سعر في مصر — تبدأ من 10 جنيه</div>
 
 <header>
   <div class="wrap">
-    <img src="assets/logo.png" alt="حمّلها">
+    <div class="brandwrap">
+      <img src="assets/logo.png" alt="حمّلها">
+      <span class="tagline">جميع خدماتك بضغطة زرار</span>
+    </div>
     <nav>
       <a href="#products">المنتجات</a>
       <a href="#teachers">للمدرسين</a>
+      <a href="#math">المناهج</a>
+      <a href="#services">الخدمات</a>
+      <a href="#all">كل الخدمات</a>
       <a href="#how">إزاي بيشتغل</a>
-      <a href="#math">الرياضيات</a>
-      <a href="#bundle">الباقة</a>
       <a href="#faq">أسئلة شائعة</a>
-      <a href="#about">مين إحنا</a>
       <a href="#contact">تواصل</a>
     </nav>
   </div>
@@ -59,7 +39,7 @@
 
 <section class="hero" id="home">
   <h1>حمّلها… واطبعها… وعلّمها</h1>
-  <p>كراسات وحزم تعليمية عربية للأطفال من ٣ إلى ٦ سنوات. بتدفع مرة واحدة، الملف يوصلك فورًا، واطبعه في البيت قد ما تحب.</p>
+  <p>كراسات وحزم تعليمية عربية للأطفال من ٣ إلى ٦ سنوات، وخدمات إبداعية لمشروعك. بتدفع مرة واحدة، والملف يوصلك على واتساب، واطبعه في البيت قد ما تحب.</p>
   <a class="btn" href="#products">شوف المنتجات</a>
 </section>
 
@@ -67,559 +47,530 @@
   <h2>منتجاتنا</h2>
   <p class="sub">كل حزمة ملف رقمي كامل، جاهز للطباعة على ورق عادي</p>
   <div class="wrap cards">
-    <div class="card">
-      <img src="assets/p1_cover.png" alt="كراسة الحروف العربية">
-      <div class="body">
-        <h3>كراسة الحروف العربية</h3>
-        <p>٣٣ صفحة: كل حرف في صفحة — تلوين الحرف، صورة تبدأ بالحرف، سطور تتبع، ولعبة «لاقي الحرف».</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="p1">اطلبها</a>
-        <a href="p1.html" style="display:inline-block; margin-inline-start:10px; color:var(--blue);">تفاصيل أكتر ←</a>
+      <div class="card">
+        <img src="assets/p1_cover.png" alt="كراسة الحروف العربية" loading="lazy">
+        <div class="body">
+          <h3>كراسة الحروف العربية</h3>
+          <p>٣٣ صفحة: كل حرف في صفحة — تلوين الحرف، صورة تبدأ بالحرف، سطور تتبع، ولعبة «لاقي الحرف».</p>
+          <div class="price">15 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%83%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%83%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B1%D9%88%D9%81%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9">تفاصيل أكتر ←</a>
+        </div>
       </div>
-    </div>
-    <div class="card">
-      <img src="assets/p2_cover.png" alt="حزمة الأرقام والعد">
-      <div class="body">
-        <h3>حزمة الأرقام والعد</h3>
-        <p>٢٨ صفحة: الأرقام من ١ إلى ٢٠ بالتتبع والعدّ، وألعاب جمع ومقارنة وتوصيل النقاط.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="p2">اطلبها</a>
-        <a href="p2.html" style="display:inline-block; margin-inline-start:10px; color:var(--blue);">تفاصيل أكتر ←</a>
+      <div class="card">
+        <img src="assets/p2_cover.png" alt="حزمة الأرقام والعد" loading="lazy">
+        <div class="body">
+          <h3>حزمة الأرقام والعد</h3>
+          <p>٢٨ صفحة: الأرقام من ١ لـ١٠، عدّ، مقارنة، وجمع بسيط بالصور.</p>
+          <div class="price">15 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AD%D8%B2%D9%85%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%D9%88%D8%A7%D9%84%D8%B9%D8%AF">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AD%D8%B2%D9%85%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85%20%D9%88%D8%A7%D9%84%D8%B9%D8%AF">تفاصيل أكتر ←</a>
+        </div>
       </div>
-    </div>
-    <div class="card">
-      <img src="assets/p7_cover.png" alt="قصة مخصصة باسم وصورة طفلك">
-      <div class="body">
-        <h3>قصة مخصصة لحد بتحبه</h3>
-        <p>قصة مصوّرة بطلها ابنك أو بنتك أو حد من العيلة — هدية شخصية لحد بتحبه. اختار الستايل (صور حقيقية، 3D بنفس الأشخاص، كرتون) والثيم، ابعت الصور، واستلم PDF جاهز.</p>
-        <div class="price">30 جنيه</div>
-        <a class="btn" href="#order" data-product="p7">اطلبها</a>
-        <a href="p7.html" style="display:inline-block; margin-inline-start:10px; color:var(--blue);">تفاصيل أكتر ←</a>
+      <div class="card">
+        <img src="assets/p3_cover.png" alt="حزمة التلوين والمهارات" loading="lazy">
+        <div class="body">
+          <h3>حزمة التلوين والمهارات</h3>
+          <p>٣٣ صفحة: تلوين ومهارات يدوية وأنشطة تشغل الطفل وتعلّمه.</p>
+          <div class="price">15 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AD%D8%B2%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D9%84%D9%88%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AD%D8%B2%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D9%84%D9%88%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA">تفاصيل أكتر ←</a>
+        </div>
       </div>
-    </div>
-    <div class="card">
-      <img src="assets/p3_cover.png" alt="حزمة التلوين والمهارات">
-      <div class="body">
-        <h3>حزمة التلوين والمهارات</h3>
-        <p>٣٣ صفحة: ١٥ صفحة تلوين كبيرة، متاهات، لعبة الظلال، أشكال وألوان، وقص ولصق.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="p3">اطلبها</a>
-        <a href="p3.html" style="display:inline-block; margin-inline-start:10px; color:var(--blue);">تفاصيل أكتر ←</a>
+      <div class="card">
+        <img src="assets/p7_cover.png" alt="قصة مخصصة باسم وصورة طفلك" loading="lazy">
+        <div class="body">
+          <h3>قصة مخصصة باسم وصورة طفلك</h3>
+          <p>قصة قصيرة باسم طفلك وصورته، جاهزة للطباعة في البيت.</p>
+          <div class="price">30 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%82%D8%B5%D8%A9%20%D9%85%D8%AE%D8%B5%D8%B5%D8%A9%20%D8%A8%D8%A7%D8%B3%D9%85%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B7%D9%81%D9%84%D9%83">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%82%D8%B5%D8%A9%20%D9%85%D8%AE%D8%B5%D8%B5%D8%A9%20%D8%A8%D8%A7%D8%B3%D9%85%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B7%D9%81%D9%84%D9%83">تفاصيل أكتر ←</a>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="tools">
-  <h2>برومبتات وأدوات شغل للكبار</h2>
-  <p class="sub">برومبتات ذكاء اصطناعي مكتوبة عربي من الأول، كل برومبت مجرب ونتيجته مسجلة جوه الملف — وأدوات جاهزة للشغل والطباعة</p>
-  <div class="wrap cards">
-    <div class="card">
-      <img src="assets/b1_cover.png" alt="برومبتات التسويق">
-      <div class="body">
-        <h3>برومبتات التسويق</h3>
-        <p>٢٥ برومبت مجرب للإعلانات وتسويق النشاط — انسخ وجرب على طول.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b1">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b2_cover.png" alt="برومبتات صناعة المحتوى">
-      <div class="body">
-        <h3>برومبتات صناعة المحتوى</h3>
-        <p>٢٥ برومبت لكتابة البوستات والمحتوى بالعربي.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b2">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b3_cover.png" alt="برومبتات الفريلانسر">
-      <div class="body">
-        <h3>برومبتات الفريلانسر</h3>
-        <p>٢٠ برومبت لعروض الأسعار ورسائل العملاء وتنظيم الشغل.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b3">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b4_cover.png" alt="برومبتات المدرسين">
-      <div class="body">
-        <h3>برومبتات المدرسين</h3>
-        <p>٢٠ برومبت للتحضير والامتحانات ومتابعة الطلاب.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b4">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b5_cover.png" alt="برومبتات الدكاترة والعيادات">
-      <div class="body">
-        <h3>برومبتات الدكاترة والعيادات</h3>
-        <p>٢٠ برومبت للإدارة والتسويق والتوعية — مش للتشخيص.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b5">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b6_cover.png" alt="برومبتات المهندسين">
-      <div class="body">
-        <h3>برومبتات المهندسين</h3>
-        <p>٢٠ برومبت للتقارير والمذكرات الفنية والحسابات.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b6">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b7_cover.png" alt="برومبتات العقارات">
-      <div class="body">
-        <h3>برومبتات العقارات</h3>
-        <p>٢٠ برومبت لإعلانات العقارات ومتابعة العملاء.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b7">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/b8_cover.png" alt="برومبتات المطاعم">
-      <div class="body">
-        <h3>برومبتات المطاعم</h3>
-        <p>٢٠ برومبت للمنيو والعروض وخدمة العملاء.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="b8">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/bpack_cover.png" alt="مكتبة البرومبتات الكاملة">
-      <div class="body">
-        <h3>مكتبة البرومبتات الكاملة</h3>
-        <p>الـ ٨ حزم كلهم: ١٧٠ برومبت مجرب — أوفر من شراء كل حزمة لوحدها.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="bpack">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/plan_cover.png" alt="بلانرز للطباعة">
-      <div class="body">
-        <h3>بلانرز للطباعة</h3>
-        <p>صفحات تنظيم يومية وأسبوعية، تطبعها على أي ورق عادي.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="plan">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/kit_cover.png" alt="كيت الفريلانسر">
-      <div class="body">
-        <h3>كيت الفريلانسر</h3>
-        <p>فاتورة وعرض سعر وعقد وإيصال استلام — نماذج جاهزة تشتغل بيها فورًا.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="kit">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/teach_cover.png" alt="أدوات المدرس">
-      <div class="body">
-        <h3>أدوات المدرس</h3>
-        <p>شهادة تقدير وكشف متابعة ونموذج تحضير درس وترويسة امتحان — جاهزة للطباعة.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="teach">اطلبها</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="teachers">
-  <h2>قسم المدرسين</h2>
-  <p class="sub">قسم مستقل للمناهج: كل صف له صفحته وكل مادة ليها ملفاتها، بترتيب أبواب كتاب الوزارة</p>
-  <h3 style="text-align:center;margin:20px 0 6px;">اختار الصف</h3>
-  <div class="wrap cards">
-    <div class="card">
-      <img src="assets/g1pack_cover.png" alt="باكدج رياضيات الأول">
-      <div class="body">
-        <h3>الصف الأول الابتدائي</h3>
-        <p>الرياضيات جاهزة: مذكرة شرح + أوراق عمل + بنك أسئلة + مراجعة وامتحانات، بترتيب أبواب كتاب الوزارة.</p>
-        <div class="price">كل منتج بـ 15 جنيه</div>
-        <a class="btn" href="g1.html">ادخل صفحة الصف</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/g2pack_cover.png" alt="باكدج رياضيات الثاني">
-      <div class="body">
-        <h3>الصف الثاني الابتدائي</h3>
-        <p>الرياضيات جاهزة: مذكرة شرح + أوراق عمل + بنك أسئلة + مراجعة وامتحانات، بترتيب فصول كتاب الوزارة (طبعة <bdi dir="ltr">٢٠٢٥/٢٠٢٦</bdi>).</p>
-        <div class="price">كل منتج بـ 15 جنيه</div>
-        <a class="btn" href="g2.html">ادخل صفحة الصف</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/g3pack_cover.png" alt="باكدج رياضيات الثالث">
-      <div class="body">
-        <h3>الصف الثالث الابتدائي</h3>
-        <p>الرياضيات جاهزة: مذكرة شرح + أوراق عمل + بنك أسئلة + مراجعة وامتحانات، بترتيب أبواب كتاب الوزارة.</p>
-        <div class="price">كل منتج بـ 15 جنيه</div>
-        <a class="btn" href="g3.html">ادخل صفحة الصف</a>
-      </div>
-    </div>
-    <div class="card" style="opacity:0.55;">
-      <div class="body">
-        <h3>الصف الرابع الابتدائي</h3>
-        <p>نفس الحزمة الكاملة لكل المواد.</p>
-        <div class="price">قريبًا</div>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/g5pack_cover.png" alt="باكدج رياضيات الخامس">
-      <div class="body">
-        <h3>الصف الخامس الابتدائي</h3>
-        <p>الرياضيات جاهزة: مذكرة شرح + أوراق عمل + بنك أسئلة + مراجعة وامتحانات، بترتيب أبواب كتاب الوزارة.</p>
-        <div class="price">كل منتج بـ 15 جنيه</div>
-        <a class="btn" href="g5.html">ادخل صفحة الصف</a>
-      </div>
-    </div>
-    <div class="card" style="opacity:0.55;">
-      <div class="body">
-        <h3>الصف السادس الابتدائي</h3>
-        <p>نفس الحزمة الكاملة لكل المواد.</p>
-        <div class="price">قريبًا</div>
-      </div>
-    </div>
-  </div>
-  <h3 style="text-align:center;margin:36px 0 6px;">أدوات المعلم العامة</h3>
-  <p class="sub">ملفات تنظيم وتعزيز لكل معلم، مهما كانت المادة</p>
-  <div class="wrap cards">
-    <div class="card">
-      <img src="assets/t1_cover.png" alt="ملف إنجاز المعلم">
-      <div class="body">
-        <h3>ملف إنجاز المعلم</h3>
-        <p>١٢ صفحة: بياناتك، أهدافك، سجل إنجازات، شواهد، تنمية مهنية، وتقييم ذاتي.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="t1">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/t2_cover.png" alt="بنك الأسئلة والامتحانات">
-      <div class="body">
-        <h3>بنك الأسئلة والامتحانات</h3>
-        <p>٨٠ سؤال عربي ورياضيات + نموذجا امتحان شامل + نماذج الإجابات.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="t2">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/t3_cover.png" alt="شهادات وكروت تعزيز">
-      <div class="body">
-        <h3>شهادات وكروت تعزيز</h3>
-        <p>٤ شهادات تقدير بتصميمات مختلفة + ٣٢ بطاقة تعزيز سلوك جاهزة للقص.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="t3">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/t4_cover.png" alt="جداول حصص وتخطيط أسبوعي">
-      <div class="body">
-        <h3>جداول حصص وتخطيط أسبوعي</h3>
-        <p>٥ صفحات: جدولان للحصص، تخطيط أسبوعي، وقائمة تحضير — مدخل رخيص لأدوات المعلم.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="t4">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/t5_cover.png" alt="مراجعات المرحلة الابتدائية">
-      <div class="body">
-        <h3>مراجعات المرحلة الابتدائية</h3>
-        <p>٩ موضوعات عربي ورياضيات في نقاط واضحة، جاهزة للحصة وللمراجعة البيتية.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="t5">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/t6_cover.png" alt="أنشطة الحروف والأرقام">
-      <div class="body">
-        <h3>أنشطة الحروف والأرقام</h3>
-        <p>١١ نشاط متنوع للصف الأول والثاني: توصيل، تكميل، عد، أنماط، وبحث عن كلمات.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="t6">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/tbundle_cover.png" alt="حقيبة المعلم الكاملة">
-      <div class="body">
-        <h3>حقيبة المعلم الكاملة</h3>
-        <p>الـ ٦ ملفات كلها (٦١ صفحة أدوات للمعلم) بسعر أوفر من شراء كل ملف لوحده.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="tbundle">اطلبها</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="students">
-  <h2>للطلاب</h2>
-  <p class="sub">مذاكرة منظمة وتدريبات أساسية — ملفات رقمية جاهزة للطباعة</p>
-  <div class="wrap cards">
-    <div class="card">
-      <img src="assets/s1_cover.png" alt="جدول المراجعة والمذاكرة">
-      <div class="body">
-        <h3>جدول المراجعة والمذاكرة</h3>
-        <p>٤ صفحات: جدول أسبوعي، متابعة مواد، خطة ١٤ يوم قبل الامتحان، وأهداف — أرخص مدخل.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="s1">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/s2_cover.png" alt="ملخصات وخرائط ذهنية">
-      <div class="body">
-        <h3>ملخصات وخرائط ذهنية</h3>
-        <p>٦ خرائط ذهنية للمواد الأساسية + صفحة طريقة المذاكرة الذكية.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="s2">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/s3_cover.png" alt="كراسة الخط والإملاء">
-      <div class="body">
-        <h3>كراسة الخط والإملاء</h3>
-        <p>١٥ صفحة: ٢٨ حرف للتتبع مع كلمات لكل حرف، وسطور للتدريب.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="s3">اطلبها</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/s4_cover.png" alt="تدريب الضرب والكسور">
-      <div class="body">
-        <h3>تدريب الضرب والكسور</h3>
-        <p>١٣ صفحة: جداول الضرب ٢-١٠ بتدريبات، تمهيد الكسور بأشكال ملونة، والإجابات.</p>
-        <div class="price">15 جنيه</div>
-        <a class="btn" href="#order" data-product="s4">اطلبها</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="how">
-  <h2>إزاي بيشتغل؟</h2>
-  <p class="sub">ثلاث خطوات وتبدأ تلعب وتتعلم مع ابنك</p>
-  <div class="wrap steps">
-    <div class="step"><div class="num">١</div><h3>اختار وادفع</h3><p>اختار الحزمة وادفع بفودافون كاش، وابعتلنا إيصال الدفع على واتساب.</p></div>
-    <div class="step"><div class="num">٢</div><h3>استلم فورًا</h3><p>نبعتلك الملف على واتساب أو الإيميل في نفس اليوم.</p></div>
-    <div class="step"><div class="num">٣</div><h3>اطبع والعب</h3><p>اطبع في البيت أو أي مكتبة، واستخدمه تاني لأخواته براحتك.</p></div>
-  </div>
-</section>
-
-<section id="math">
-  <h2>كتب الرياضيات الابتدائية</h2>
-  <p class="sub">مذكرة شرح، أوراق عمل، بنك أسئلة، ومراجعة نهائية — 15 جنيه للملف الواحد</p>
-  <div class="wrap cards">
-    <div class="card">
-      <img src="assets/g1sharh_cover.png" alt="رياضيات الصف الأول الابتدائي">
-      <div class="body">
-        <h3>رياضيات الصف الأول</h3>
-        <p>شرح وأوراق عمل وبنك أسئلة ومراجعة نهائية.</p>
-        <div class="price">15 جنيه للملف</div>
-        <a class="btn" href="g1.html">شوف الصف الأول</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/g2sharh_cover.png" alt="رياضيات الصف الثاني الابتدائي">
-      <div class="body">
-        <h3>رياضيات الصف الثاني</h3>
-        <p>شرح وأوراق عمل وبنك أسئلة ومراجعة نهائية.</p>
-        <div class="price">15 جنيه للملف</div>
-        <a class="btn" href="g2.html">شوف الصف الثاني</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/g3sharh_cover.png" alt="رياضيات الصف الثالث الابتدائي">
-      <div class="body">
-        <h3>رياضيات الصف الثالث</h3>
-        <p>شرح وأوراق عمل وبنك أسئلة ومراجعة نهائية.</p>
-        <div class="price">15 جنيه للملف</div>
-        <a class="btn" href="g3.html">شوف الصف الثالث</a>
-      </div>
-    </div>
-    <div class="card">
-      <img src="assets/g5sharh_cover.png" alt="رياضيات الصف الخامس الابتدائي">
-      <div class="body">
-        <h3>رياضيات الصف الخامس</h3>
-        <p>شرح وأوراق عمل وبنك أسئلة ومراجعة نهائية.</p>
-        <div class="price">15 جنيه للملف</div>
-        <a class="btn" href="g5.html">شوف الصف الخامس</a>
-      </div>
-    </div>
   </div>
 </section>
 
 <section id="bundle">
   <h2>الباقة الكاملة</h2>
-  <p class="sub">الثلاث حزم مع بعض — حروف وأرقام ومهارات</p>
+  <p class="sub">الحزم الثلاثة مع بعض — حروف وأرقام ومهارات</p>
   <div class="wrap">
     <div class="bundle">
       <h3>٩٤ صفحة تعليم ولعب</h3>
-      <div class="price">15 جنيه</div>
-      <a class="btn" href="#order" data-product="bundle">اطلب الباقة</a>
-      <p class="note">كل المنتجات بسعر واحد: 15 جنيه</p>
+      <div class="price" style="font-size:30px">25 جنيه <small>45 جنيه</small></div>
+      <p class="note">وفّر 20 جنيه: الحزم الثلاثة مع بعض بدل 45 جنيه</p>
+      <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">اطلب الباقة</a>
     </div>
+  </div>
+</section>
+
+<section id="teachers">
+  <h2>للمدرسين</h2>
+  <p class="sub">ملفات جاهزة توفّر عليك وقت التحضير</p>
+  <div class="wrap cards">
+      <div class="card">
+        <img src="assets/tbundle_cover.png" alt="حقيبة المعلم الكاملة" loading="lazy">
+        <div class="body">
+          <h3>حقيبة المعلم الكاملة</h3>
+          <p>٦ ملفات: ملف إنجاز + بنك أسئلة + شهادات + جداول + مراجعات + أنشطة.</p>
+          <div class="price">45 جنيه <small>90 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AD%D9%82%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AD%D9%82%D9%8A%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/bpack_cover.png" alt="مكتبة البرومبتات الكاملة" loading="lazy">
+        <div class="body">
+          <h3>مكتبة البرومبتات الكاملة</h3>
+          <p>٨ حزم و١٧٠ برومبت مجرب لكل المجالات.</p>
+          <div class="price">45 جنيه <small>120 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D9%85%D8%A8%D8%AA%D8%A7%D8%AA%20%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section id="math">
+  <h2>باكدجات المناهج</h2>
+  <p class="sub">لكل مادة ٤ ملفات: مذكرة شرح، أوراق عمل، بنك أسئلة، ومراجعة وامتحانات</p>
+  <div class="wrap cards">
+      <div class="card">
+        <img src="assets/g1pack_cover.png" alt="باكدج رياضيات الصف الأول" loading="lazy">
+        <div class="body">
+          <h3>باكدج رياضيات الصف الأول</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/g2pack_cover.png" alt="باكدج رياضيات الصف الثاني" loading="lazy">
+        <div class="body">
+          <h3>باكدج رياضيات الصف الثاني</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/g3pack_cover.png" alt="باكدج رياضيات الصف الثالث" loading="lazy">
+        <div class="body">
+          <h3>باكدج رياضيات الصف الثالث</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/g5pack_cover.png" alt="باكدج رياضيات الصف الخامس" loading="lazy">
+        <div class="body">
+          <h3>باكدج رياضيات الصف الخامس</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/arg1pack_cover.png" alt="باكدج لغة عربية الصف الأول" loading="lazy">
+        <div class="body">
+          <h3>باكدج لغة عربية الصف الأول</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D8%BA%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D8%BA%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/arg3pack_cover.png" alt="باكدج لغة عربية الصف الثالث" loading="lazy">
+        <div class="body">
+          <h3>باكدج لغة عربية الصف الثالث</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D8%BA%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D8%BA%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/arg5pack_cover.png" alt="باكدج لغة عربية الصف الخامس" loading="lazy">
+        <div class="body">
+          <h3>باكدج لغة عربية الصف الخامس</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D8%BA%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D8%BA%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/scg3pack_cover.png" alt="باكدج علوم الصف الثالث" loading="lazy">
+        <div class="body">
+          <h3>باكدج علوم الصف الثالث</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/scg5pack_cover.png" alt="باكدج علوم الصف الخامس" loading="lazy">
+        <div class="body">
+          <h3>باكدج علوم الصف الخامس</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%B9%D9%84%D9%88%D9%85%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/ikg1pack_cover.png" alt="باكدج اكتشف الصف الأول" loading="lazy">
+        <div class="body">
+          <h3>باكدج اكتشف الصف الأول</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%A7%D9%83%D8%AA%D8%B4%D9%81%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D8%A7%D9%83%D8%AA%D8%B4%D9%81%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/eng1pack_cover.png" alt="باكدج Math بالإنجليزي الصف الأول" loading="lazy">
+        <div class="body">
+          <h3>باكدج Math بالإنجليزي الصف الأول</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20Math%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20Math%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/eng3pack_cover.png" alt="باكدج Math بالإنجليزي الصف الثالث" loading="lazy">
+        <div class="body">
+          <h3>باكدج Math بالإنجليزي الصف الثالث</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20Math%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20Math%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/eng5pack_cover.png" alt="باكدج Math بالإنجليزي الصف الخامس" loading="lazy">
+        <div class="body">
+          <h3>باكدج Math بالإنجليزي الصف الخامس</h3>
+          <p>٤ ملفات للمادة: شرح، أوراق عمل، بنك أسئلة، مراجعة وامتحانات.</p>
+          <div class="price">45 جنيه <small>60 جنيه</small></div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20Math%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20Math%20%D8%A8%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>خدماتنا الجديدة</h2>
+  <p class="sub">أسعار ثابتة، من غير اتفاق — ابعت الملف أو التفاصيل على واتساب</p>
+  <div class="wrap cards">
+      <div class="card">
+        
+        <div class="body">
+          <h3>تفريغ صوت أو فيديو لمكتوب</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%B1%D9%8A%D8%BA%20%D8%B5%D9%88%D8%AA%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%84%D9%85%D9%83%D8%AA%D9%88%D8%A8">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D9%81%D8%B1%D9%8A%D8%BA%20%D8%B5%D9%88%D8%AA%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%84%D9%85%D9%83%D8%AA%D9%88%D8%A8">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>ترجمة عربي ↔ إنجليزي</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%20%E2%86%94%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D8%B9%D8%B1%D8%A8%D9%8A%20%E2%86%94%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>تجميع صورك في ملف PDF منظم</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%AC%D9%85%D9%8A%D8%B9%20%D8%B5%D9%88%D8%B1%D9%83%20%D9%81%D9%8A%20%D9%85%D9%84%D9%81%20PDF%20%D9%85%D9%86%D8%B8%D9%85">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%85%D9%8A%D8%B9%20%D8%B5%D9%88%D8%B1%D9%83%20%D9%81%D9%8A%20%D9%85%D9%84%D9%81%20PDF%20%D9%85%D9%86%D8%B8%D9%85">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>وصف منتجات لمتجرك</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%88%D8%B5%D9%81%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D9%84%D9%85%D8%AA%D8%AC%D8%B1%D9%83">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%88%D8%B5%D9%81%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D9%84%D9%85%D8%AA%D8%AC%D8%B1%D9%83">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>تلخيص كتاب أو محاضرة أو فيديو في نقاط</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%84%D8%AE%D9%8A%D8%B5%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A3%D9%88%20%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%81%D9%8A%20%D9%86%D9%82%D8%A7%D8%B7">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D9%84%D8%AE%D9%8A%D8%B5%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A3%D9%88%20%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%81%D9%8A%20%D9%86%D9%82%D8%A7%D8%B7">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>تصحيح وتدقيق لغوي للنصوص</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD%20%D9%88%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20%D9%84%D8%BA%D9%88%D9%8A%20%D9%84%D9%84%D9%86%D8%B5%D9%88%D8%B5">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD%20%D9%88%D8%AA%D8%AF%D9%82%D9%8A%D9%82%20%D9%84%D8%BA%D9%88%D9%8A%20%D9%84%D9%84%D9%86%D8%B5%D9%88%D8%B5">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>صفحة سوشيال كاملة: غلاف وصورة وبايو</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%3A%20%D8%BA%D9%84%D8%A7%D9%81%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D9%88%D8%A8%D8%A7%D9%8A%D9%88">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%83%D8%A7%D9%85%D9%84%D8%A9%3A%20%D8%BA%D9%84%D8%A7%D9%81%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9%20%D9%88%D8%A8%D8%A7%D9%8A%D9%88">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>نص إعلان ممول جاهز</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">10 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%86%D8%B5%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%85%D9%85%D9%88%D9%84%20%D8%AC%D8%A7%D9%87%D8%B2">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%86%D8%B5%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%85%D9%85%D9%88%D9%84%20%D8%AC%D8%A7%D9%87%D8%B2">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>تصميم 5 بوستات أو إعلانات سوشيال</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%205%20%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D8%AA%20%D8%A3%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%205%20%D8%A8%D9%88%D8%B3%D8%AA%D8%A7%D8%AA%20%D8%A3%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>ملف Excel لحساباتك بمعادلات جاهزة</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%84%D9%81%20Excel%20%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D9%83%20%D8%A8%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%85%D9%84%D9%81%20Excel%20%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D9%83%20%D8%A8%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA%20%D8%AC%D8%A7%D9%87%D8%B2%D8%A9">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>عرض تقديمي PowerPoint جاهز</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B9%D8%B1%D8%B6%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%D9%8A%20PowerPoint%20%D8%AC%D8%A7%D9%87%D8%B2">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D8%B1%D8%B6%20%D8%AA%D9%82%D8%AF%D9%8A%D9%85%D9%8A%20PowerPoint%20%D8%AC%D8%A7%D9%87%D8%B2">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>لوجو وشعار لمشروعك</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%84%D9%88%D8%AC%D9%88%20%D9%88%D8%B4%D8%B9%D8%A7%D8%B1%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%83">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D9%84%D9%88%D8%AC%D9%88%20%D9%88%D8%B4%D8%B9%D8%A7%D8%B1%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%83">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>خطة محتوى شهرية 30 بوست</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AE%D8%B7%D8%A9%20%D9%85%D8%AD%D8%AA%D9%88%D9%89%20%D8%B4%D9%87%D8%B1%D9%8A%D8%A9%2030%20%D8%A8%D9%88%D8%B3%D8%AA">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AE%D8%B7%D8%A9%20%D9%85%D8%AD%D8%AA%D9%88%D9%89%20%D8%B4%D9%87%D8%B1%D9%8A%D8%A9%2030%20%D8%A8%D9%88%D8%B3%D8%AA">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>إنفوجرافيك لموضوع</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A5%D9%86%D9%81%D9%88%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83%20%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A5%D9%86%D9%81%D9%88%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83%20%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>تحويل فيديو طويل لـ5 ريلز أو شورتات</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">20 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%84%D9%805%20%D8%B1%D9%8A%D9%84%D8%B2%20%D8%A3%D9%88%20%D8%B4%D9%88%D8%B1%D8%AA%D8%A7%D8%AA">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AD%D9%88%D9%8A%D9%84%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%B7%D9%88%D9%8A%D9%84%20%D9%84%D9%805%20%D8%B1%D9%8A%D9%84%D8%B2%20%D8%A3%D9%88%20%D8%B4%D9%88%D8%B1%D8%AA%D8%A7%D8%AA">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+      <div class="card">
+        
+        <div class="body">
+          <h3>دبلجة فيديو بصوت عربي مصري</h3>
+          <p>تنفيذ حسب الطلب، والتسليم على واتساب.</p>
+          <div class="price">25 جنيه</div>
+          <a class="btn" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AF%D8%A8%D9%84%D8%AC%D8%A9%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B5%D8%B1%D9%8A">اطلبها</a>
+          <a class="more" href="https://wa.me/201210252512?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AF%D8%A8%D9%84%D8%AC%D8%A9%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A8%D8%B5%D9%88%D8%AA%20%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B5%D8%B1%D9%8A">تفاصيل أكتر ←</a>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section id="all">
+  <h2>خدماتنا</h2>
+  <p class="sub">٥٣ خدمة إبداعية — الاتفاق على التفاصيل والسعر قبل البدء</p>
+  <div class="wrap">
+    <h3 class="grp">تصميم وإعلانات</h3>
+    <ul class="svclist">
+      <li><b>إعلانات وبوسترات</b><span>تصميم إعلانات للمحلات والمدرسين والمشاريع الصغيرة، بصور وألوان تناسب نشاطك.</span><em>حسب الاتفاق</em></li>
+      <li><b>شعارات وهوية للمشاريع الصغيرة</b><span>شعار وألوان وقوالب بوستات لصفحتك.</span><em>حسب الاتفاق</em></li>
+      <li><b>صور مصغرة ليوتيوب وأغلفة</b><span>صورة مصغرة جذابة لفيديوهاتك وغلاف لصفحتك.</span><em>حسب الاتفاق</em></li>
+      <li><b>قوالب جاهزة</b><span>قوالب إعلانات وبوستات تعدلها بنفسك.</span><em>حسب الاتفاق</em></li>
+      <li><b>ستيكرز واتساب</b><span>ستيكرز بشخصيتك أو اسم مشروعك.</span><em>حسب الاتفاق</em></li>
+      <li><b>كروت شخصية وقوائم أسعار ومنيو</b><span>تصميم كارت أو منيو أو قائمة أسعار جاهزة للطباعة أو المشاركة.</span><em>حسب الاتفاق</em></li>
+      <li><b>شهادات وإنفوجرافيك</b><span>تصميم شهادة تقدير أو إنفوجرافيك يلخص معلومات تعطيها لي.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">فيديو وصوت</h3>
+    <ul class="svclist">
+      <li><b>فيديوهات قصيرة وريلز</b><span>فيديوهات إعلانية قصيرة لفيسبوك وإنستجرام وتيك توك.</span><em>حسب الاتفاق</em></li>
+      <li><b>فيديو تهنئة وعيد ميلاد</b><span>فيديو مخصص باسم الشخص والمناسبة، جاهز للإرسال على واتساب.</span><em>حسب الاتفاق</em></li>
+      <li><b>تعليق صوتي بالعربي</b><span>صوت عربي واضح لفيديوهات الشرح والإعلانات، بصوت مولد بالذكاء الاصطناعي.</span><em>حسب الاتفاق</em></li>
+      <li><b>دبلجة وترجمة فيديو للعربي</b><span>نقل فيديو من لغة تانية للعربي بصوت وترجمة مناسبين.</span><em>حسب الاتفاق</em></li>
+      <li><b>ترجمة نصية للفيديو</b><span>ملف ترجمة مكتوب ومتزامن مع الفيديو.</span><em>حسب الاتفاق</em></li>
+      <li><b>مونتاج وتحسين فيديو</b><span>قص وترتيب مقاطعك مع نصوص وموسيقى بحسب ما ترسله.</span><em>حسب الاتفاق</em></li>
+      <li><b>تفريغ صوتي إلى نص</b><span>تحويل تسجيل صوتي أو فيديو إلى نص مكتوب مع مراجعة.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">صور ودعوات</h3>
+    <ul class="svclist">
+      <li><b>تعديل وتجميل الصور</b><span>تعديل بورتريه وصور منتجات وتركيب صور، من غير تغيير ملامح الوجه الأصلية.</span><em>حسب الاتفاق</em></li>
+      <li><b>ترميم الصور القديمة</b><span>تحسين الوضوح والألوان وإزالة الخدوش، مع الحفاظ على ملامح الصورة الأصلية.</span><em>حسب الاتفاق</em></li>
+      <li><b>دعوات رقمية للأفراح والمناسبات</b><span>دعوة صورة أو فيديو بتصميم أنيق وبياناتك.</span><em>حسب الاتفاق</em></li>
+      <li><b>كروت تهنئة بالأسماء</b><span>كروت للأعياد والمناسبات بالاسم الذي تريده.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">كتابة ومحتوى</h3>
+    <ul class="svclist">
+      <li><b>كتب وقصص أطفال مصورة</b><span>قصة بصور مرسومة، تتحول لكتاب أو فيديو حكاية.</span><em>حسب الاتفاق</em></li>
+      <li><b>كتابة محتوى منشورات</b><span>منشورات وعناوين وأفكار محتوى لصفحتك لمدة أسبوع أو شهر.</span><em>حسب الاتفاق</em></li>
+      <li><b>وصف منتجات للمتاجر</b><span>وصف واضح لمنتجاتك بالعربية والإنجليزية.</span><em>حسب الاتفاق</em></li>
+      <li><b>ترجمة نصوص عربي وإنجليزي</b><span>ترجمة نصوص قصيرة ورسائل ومحتوى متجر.</span><em>حسب الاتفاق</em></li>
+      <li><b>تدقيق لغوي وتحرير</b><span>مراجعة نصوص عربية وتصحيح الأخطاء.</span><em>حسب الاتفاق</em></li>
+      <li><b>كتابة سيرة ذاتية احترافية</b><span>كتابة وصياغة سيرة ذاتية من بياناتك وخبراتك، بالعربية أو الإنجليزية، مع تنسيق مرتب.</span><em>حسب الاتفاق</em></li>
+      <li><b>بروفايل لينكدإن</b><span>صياغة نبذة وعناوين وخبرات حسابك على لينكدإن. التعديل على الحساب يتم بموافقتك.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">تعليم وملفات</h3>
+    <ul class="svclist">
+      <li><b>أوراق عمل وملخصات للمدرسين والطلاب</b><span>أوراق عمل وتمارين وملخصات منظمة جاهزة للطباعة.</span><em>حسب الاتفاق</em></li>
+      <li><b>عروض تقديمية</b><span>عرض بوربوينت أو سلايدات منسق لمشروع أو دراسة أو عمل.</span><em>حسب الاتفاق</em></li>
+      <li><b>جداول وقوالب إكسل وشيتس</b><span>جدول ميزانية أو مخزون أو متابعة بسيط وجاهز للاستخدام.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">منتجات رقمية جاهزة</h3>
+    <ul class="svclist">
+      <li><b>كتب أنشطة وتلوين للأطفال</b><span>ملف PDF بصفحات تلوين وألغاز وأنشطة جاهز للطباعة.</span><em>حسب الاتفاق</em></li>
+      <li><b>حزم أوراق عمل جاهزة</b><span>حزمة أوراق عمل لمادة ومرحلة تحددها، بصيغة PDF.</span><em>حسب الاتفاق</em></li>
+      <li><b>حزم برومبتات بالعربي</b><span>مجموعة أوامر جاهزة لأدوات الذكاء الاصطناعي للمدرسين والتجار وصناع المحتوى.</span><em>حسب الاتفاق</em></li>
+      <li><b>حزم قوالب بوستات وقصص</b><span>مجموعة قوالب بنفس الألوان تغطي شهرا من النشر.</span><em>حسب الاتفاق</em></li>
+      <li><b>خطة محتوى شهرية</b><span>جدول أفكار منشورات وعناوين لمدة شهر لنشاطك.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">نصوص إعلانية ومبيعات</h3>
+    <ul class="svclist">
+      <li><b>نصوص إعلانية</b><span>نص إعلان قصير وعناوين لفيسبوك وإنستجرام وواتساب.</span><em>حسب الاتفاق</em></li>
+      <li><b>سكربت فيديو</b><span>نص مكتوب لفيديو إعلاني أو شرح بمدة محددة.</span><em>حسب الاتفاق</em></li>
+      <li><b>ردود جاهزة لواتساب بيزنس</b><span>رسالة ترحيب وردود على الأسئلة الشائعة لنشاطك.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">إدارة السوشيال ميديا</h3>
+    <ul class="svclist">
+      <li><b>خطة محتوى وجدول نشر</b><span>جدول شهري بأفكار المنشورات ومواعيدها لكل منصة تختارها.</span><em>حسب الاتفاق</em></li>
+      <li><b>تصميم منشورات وقصص</b><span>تصاميم بهوية موحدة لفيسبوك وإنستجرام وتيك توك وغيرها.</span><em>حسب الاتفاق</em></li>
+      <li><b>كتابة كابشنز وهاشتاجات</b><span>نصوص المنشورات وعناوين وهاشتاجات مناسبة لنشاطك.</span><em>حسب الاتفاق</em></li>
+      <li><b>تجهيز المنشورات للجدولة</b><span>نجهز المنشورات كاملة (التصميم والنص والموعد). النشر يتم بموافقتك على كل منشور وبحسابك، ولا نعد بنتائج ولا بعدد متابعين ولا نستخدم حسابات وهمية.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">أعمال مكتبية وبيانات</h3>
+    <ul class="svclist">
+      <li><b>إدخال وتنظيم بيانات</b><span>نقل بياناتك إلى جدول منظم وتنظيف الأخطاء والتكرار.</span><em>حسب الاتفاق</em></li>
+      <li><b>تحويل وتنسيق ملفات</b><span>تحويل ملفات بين PDF وWord وغيرها وتنسيق المستندات.</span><em>حسب الاتفاق</em></li>
+      <li><b>رسائل وإيميلات رسمية</b><span>صياغة رسالة أو إيميل مهني أو طلب بالعربية أو الإنجليزية.</span><em>حسب الاتفاق</em></li>
+      <li><b>تلخيص مستندات وأبحاث</b><span>ملخص واضح لمقال أو تقرير تعطيه لي.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">صفحات ويب بسيطة</h3>
+    <ul class="svclist">
+      <li><b>صفحة تعريفية لنشاطك</b><span>صفحة ويب بسيطة بالعربي فيها خدماتك وزر التواصل، على استضافة مجانية وبدون دومين خاص.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">بحث وتعليم</h3>
+    <ul class="svclist">
+      <li><b>تقارير وأبحاث مبسطة</b><span>تقرير منظم عن موضوع تحدده، بمصادر يمكن الرجوع إليها. المراجعة النهائية عليك.</span><em>حسب الاتفاق</em></li>
+      <li><b>شرح دروس ومراجعات</b><span>شرح مبسط لموضوع دراسي وأسئلة تدريب. للمذاكرة والفهم، وليس لحل الامتحانات بدلا منك.</span><em>حسب الاتفاق</em></li>
+      <li><b>تحضير دروس وخطط تعليمية</b><span>خطة حصة وأنشطة وأسئلة للمدرسين.</span><em>حسب الاتفاق</em></li>
+      <li><b>خطط عمل ودراسات جدوى مبسطة</b><span>خطة مشروع صغير بأرقام تقديرية توضح الفكرة، ولا تضمن ربحا.</span><em>حسب الاتفاق</em></li>
+    </ul>
+    <h3 class="grp">أتمتة وأدوات</h3>
+    <ul class="svclist">
+      <li><b>معادلات إكسل وجداول ذكية</b><span>معادلات وتنظيم وتقارير جاهزة في إكسل أو جوجل شيتس.</span><em>حسب الاتفاق</em></li>
+      <li><b>سكربتات صغيرة وأتمتة مهام</b><span>برنامج صغير أو سكربت لمهمة متكررة (تنظيم ملفات، تحويل بيانات). يُجرب على بيانات نموذجية قبل التسليم.</span><em>حسب الاتفاق</em></li>
+      <li><b>صفحة منيو وكود QR</b><span>منيو أو كتالوج على صفحة ويب بسيطة مع كود QR للوصول إليها.</span><em>حسب الاتفاق</em></li>
+      <li><b>محتوى ثنائي اللغة</b><span>نص واحد بالعربية والإنجليزية لموقعك أو متجرك أو إعلانك.</span><em>حسب الاتفاق</em></li>
+    </ul>
+  </div>
+</section>
+
+<section id="how">
+  <h2>إزاي بيشتغل</h2>
+  <p class="sub">٣ خطوات وبس</p>
+  <div class="wrap steps">
+    <div class="step"><div class="num">1</div><h3>اختار</h3><p>اختار المنتج أو الخدمة وابعت اسمها على واتساب.</p></div>
+    <div class="step"><div class="num">2</div><h3>ادفع</h3><p>حوّل المبلغ فودافون كاش على 01210252512، وابعت صورة الإيصال.</p></div>
+    <div class="step"><div class="num">3</div><h3>استلم</h3><p>يوصلك الملف على نفس المحادثة، عادة في نفس اليوم.</p></div>
   </div>
 </section>
 
 <section id="faq">
   <h2>أسئلة شائعة</h2>
-  <p class="sub"></p>
-  <div class="wrap">
-    <details><summary>الملف بيوصل إزاي؟</summary><p>على واتساب أو الإيميل بعد ما نتأكد من الدفع، عادة في نفس اليوم.</p></details>
+  <div class="wrap" style="max-width:760px">
+    <details><summary>الملف بيوصل إزاي؟</summary><p>على واتساب بعد ما نتأكد من الدفع، عادة في نفس اليوم.</p></details>
     <details><summary>أقدر أطبعه كام مرة؟</summary><p>زي ما تحب لأولادك في البيت. الملف ليك شخصيًا، وممنوع إعادة بيعه أو نشره.</p></details>
     <details><summary>ينفع للحضانات والمدارس؟</summary><p>النسخة دي للاستخدام البيتي. لو حضانة أو مدرسة عايزة رخصة استخدام جماعي، كلمنا.</p></details>
-    <details><summary>طرق الدفع إيه؟</summary><p>فودافون كاش حاليًا. بنشتغل على إضافة طرق تانية قريب.</p></details>
-    <details><summary>لو الملف فيه مشكلة؟</summary><p>كلمنا على واتساب وإما نصلحهالك أو نرجعلك فلوسك. راحتك أهم.</p></details>
+    <details><summary>طرق الدفع إيه؟</summary><p>فودافون كاش حاليًا على 01210252512.</p></details>
+    <details><summary>لو الملف فيه مشكلة؟</summary><p>كلمنا على واتساب وإما نصلحهالك أو نرجعلك فلوسك.</p></details>
   </div>
 </section>
 
 <section id="about">
   <h2>مين إحنا؟</h2>
-  <p class="sub"></p>
-  <div class="wrap" style="max-width:640px; text-align:center;">
-    <p>حمّلها مشروع مصري صغير بيحب يشوف الأطفال بيتعلموا عربي وهما مبسوطين. بنصمم كل صفحة بإيدنا، وبنجربها، وبعدها بنحطها بين إيديكم بسعر بسيط.</p>
+  <div class="wrap" style="max-width:640px;text-align:center">
+    <p>حمّلها مشروع مصري صغير بيحب يشوف الأطفال بيتعلموا عربي وهما مبسوطين. بنصمم كل صفحة بإيدنا، وبنجربها، وبعدها بنحطها بين إيديكم بسعر بسيط. وبنعمل خدمات إبداعية لأصحاب المشاريع الصغيرة بنفس الفكرة: شغل نضيف بسعر في المتناول.</p>
   </div>
 </section>
 
 <section id="contact">
   <h2>تواصل معانا</h2>
-  <p class="sub"></p>
-  <div class="wrap" style="text-align:center;">
-    <p>عندك سؤال أو اقتراح؟ كلمنا على واتساب:</p>
-    <p style="margin-top:10px;"><a class="btn alt" id="wa-link" href="https://wa.me/201210252512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%85%D9%86+%D8%AD%D9%85%D9%91%D9%84%D9%87%D8%A7" target="_blank" rel="noopener">واتساب حمّلها</a></p>
-    <p class="note">01210252512</p>
-  </div>
-</section>
-
-<section id="order">
-  <h2>اطلب دلوقتي</h2>
-  <p class="sub">سجّل طلبك وهنتواصل معاك على واتساب لتأكيد الدفع والتسليم في نفس اليوم</p>
-  <div class="wrap" style="max-width:520px;">
-    <form id="order-form" style="background:#fff;border-radius:16px;padding:24px;">
-      <label>المنتج:</label>
-      <select id="f-product" style="width:100%;padding:10px;margin:6px 0 14px;font-family:inherit;">
-        <option value="bundle">الباقة الكاملة — 15 جنيه</option>
-        <option value="p1">كراسة الحروف العربية — 15 جنيه</option>
-        <option value="p2">حزمة الأرقام والعد — 15 جنيه</option>
-        <option value="p3">حزمة التلوين والمهارات — 15 جنيه</option>
-        <option value="p7">قصة مخصصة باسم وصورة طفلك — 30 جنيه</option>
-        <option value="b1">برومبتات التسويق — 15 جنيه</option>
-        <option value="b2">برومبتات صناعة المحتوى — 15 جنيه</option>
-        <option value="b3">برومبتات الفريلانسر — 15 جنيه</option>
-        <option value="b4">برومبتات المدرسين — 15 جنيه</option>
-        <option value="b5">برومبتات الدكاترة والعيادات — 15 جنيه</option>
-        <option value="b6">برومبتات المهندسين — 15 جنيه</option>
-        <option value="b7">برومبتات العقارات — 15 جنيه</option>
-        <option value="b8">برومبتات المطاعم — 15 جنيه</option>
-        <option value="bpack">مكتبة البرومبتات الكاملة (٨ حزم) — 15 جنيه</option>
-        <option value="plan">بلانرز للطباعة — 15 جنيه</option>
-        <option value="kit">كيت الفريلانسر — 15 جنيه</option>
-        <option value="teach">أدوات المدرس — 15 جنيه</option>
-        <option value="t1">ملف إنجاز المعلم — 15 جنيه</option>
-        <option value="t2">بنك الأسئلة والامتحانات — 15 جنيه</option>
-        <option value="t3">شهادات وكروت تعزيز — 15 جنيه</option>
-        <option value="t4">جداول حصص وتخطيط أسبوعي — 15 جنيه</option>
-        <option value="t5">مراجعات المرحلة الابتدائية — 15 جنيه</option>
-        <option value="t6">أنشطة الحروف والأرقام — 15 جنيه</option>
-        <option value="tbundle">حقيبة المعلم الكاملة (٦ ملفات) — 15 جنيه</option>
-        <option value="g1sharh">مذكرة شرح الرياضيات (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="g1ws">أوراق عمل متدرجة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="g1bank">بنك الأسئلة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="g1rev">المراجعة النهائية والامتحانات (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="g1pack">باكدج الرياضيات الكاملة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="g2sharh">مذكرة شرح الرياضيات (الصف الثاني الابتدائي) — 15 جنيه</option>
-        <option value="g2ws">أوراق عمل متدرجة (الصف الثاني الابتدائي) — 15 جنيه</option>
-        <option value="g2bank">بنك الأسئلة (الصف الثاني الابتدائي) — 15 جنيه</option>
-        <option value="g2rev">المراجعة النهائية والامتحانات (الصف الثاني الابتدائي) — 15 جنيه</option>
-        <option value="g2pack">باكدج الرياضيات الكاملة (الصف الثاني الابتدائي) — 15 جنيه</option>
-        <option value="g3sharh">مذكرة شرح الرياضيات (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="g3ws">أوراق عمل متدرجة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="g3bank">بنك الأسئلة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="g3rev">المراجعة النهائية والامتحانات (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="g3pack">باكدج الرياضيات الكاملة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="g5sharh">مذكرة شرح الرياضيات (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="g5ws">أوراق عمل متدرجة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="g5bank">بنك الأسئلة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="g5rev">المراجعة النهائية والامتحانات (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="g5pack">باكدج الرياضيات الكاملة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="arg1sharh">مذكرة شرح اللغة العربية (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="arg1ws">أوراق عمل متدرجة اللغة العربية (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="arg1bank">بنك الأسئلة اللغة العربية (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="arg1rev">المراجعة النهائية والامتحانات اللغة العربية (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="arg1pack">باكدج اللغة العربية الكاملة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="arg3sharh">مذكرة شرح اللغة العربية (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="arg3ws">أوراق عمل متدرجة اللغة العربية (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="arg3bank">بنك الأسئلة اللغة العربية (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="arg3rev">المراجعة النهائية والامتحانات اللغة العربية (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="arg3pack">باكدج اللغة العربية الكاملة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="arg5sharh">مذكرة شرح اللغة العربية (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="arg5ws">أوراق عمل متدرجة اللغة العربية (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="arg5bank">بنك الأسئلة اللغة العربية (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="arg5rev">المراجعة النهائية والامتحانات اللغة العربية (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="arg5pack">باكدج اللغة العربية الكاملة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="scg3sharh">مذكرة شرح العلوم (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="scg3ws">أوراق عمل متدرجة العلوم (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="scg3bank">بنك الأسئلة العلوم (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="scg3rev">المراجعة النهائية والامتحانات العلوم (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="scg3pack">باكدج العلوم الكاملة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="scg5sharh">مذكرة شرح العلوم (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="scg5ws">أوراق عمل متدرجة العلوم (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="scg5bank">بنك الأسئلة العلوم (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="scg5rev">المراجعة النهائية والامتحانات العلوم (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="scg5pack">باكدج العلوم الكاملة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="ikg1sharh">مذكرة شرح اكتشف (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="ikg1ws">أوراق عمل متدرجة اكتشف (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="ikg1bank">بنك الأسئلة اكتشف (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="ikg1rev">المراجعة النهائية والامتحانات اكتشف (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="ikg1pack">باكدج اكتشف الكاملة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="eng1sharh">رياضيات بالإنجليزي (Math): مذكرة الشرح (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="eng1ws">رياضيات بالإنجليزي (Math): أوراق العمل المتدرجة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="eng1bank">رياضيات بالإنجليزي (Math): بنك الأسئلة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="eng1rev">رياضيات بالإنجليزي (Math): المراجعة النهائية والامتحانات (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="eng1pack">رياضيات بالإنجليزي (Math): الباكدج الكاملة (الصف الأول الابتدائي) — 15 جنيه</option>
-        <option value="eng3sharh">رياضيات بالإنجليزي (Math): مذكرة الشرح (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="eng3ws">رياضيات بالإنجليزي (Math): أوراق العمل المتدرجة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="eng3bank">رياضيات بالإنجليزي (Math): بنك الأسئلة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="eng3rev">رياضيات بالإنجليزي (Math): المراجعة النهائية والامتحانات (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="eng3pack">رياضيات بالإنجليزي (Math): الباكدج الكاملة (الصف الثالث الابتدائي) — 15 جنيه</option>
-        <option value="eng5sharh">رياضيات بالإنجليزي (Math): مذكرة الشرح (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="eng5ws">رياضيات بالإنجليزي (Math): أوراق العمل المتدرجة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="eng5bank">رياضيات بالإنجليزي (Math): بنك الأسئلة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="eng5rev">رياضيات بالإنجليزي (Math): المراجعة النهائية والامتحانات (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="eng5pack">رياضيات بالإنجليزي (Math): الباكدج الكاملة (الصف الخامس الابتدائي) — 15 جنيه</option>
-        <option value="s1">جدول المراجعة والمذاكرة — 15 جنيه</option>
-        <option value="s2">ملخصات وخرائط ذهنية — 15 جنيه</option>
-        <option value="s3">كراسة الخط والإملاء — 15 جنيه</option>
-        <option value="s4">تدريب الضرب والكسور — 15 جنيه</option>
-      </select>
-      <div id="p7-fields" style="display:none;">
-        <label>ستايل الرسوم:</label>
-        <select id="f-style" style="width:100%;padding:10px;margin:6px 0 14px;font-family:inherit;">
-          <option value="real">فوتورياليستك (شبه الصور الحقيقية)</option>
-          <option value="3d">ثلاثي الأبعاد (3D)</option>
-          <option value="cartoon">كرتون</option>
-        </select>
-        <label>ثيم القصة (اختياري — سيبه فاضي واحنا نقترح):</label>
-        <input id="f-theme" type="text" style="width:100%;padding:10px;margin:6px 0 6px;font-family:inherit;">
-        <p class="note" style="color:var(--gray);font-size:14px;">بعد تسجيل الطلب هنكلمك على واتساب تبعت ٢–٣ صور واضحة لوش طفلك.</p>
-      </div>
-      <label>الاسم:</label>
-      <input id="f-name" type="text" style="width:100%;padding:10px;margin:6px 0 14px;font-family:inherit;" required>
-      <label>رقم الواتساب:</label>
-      <input id="f-phone" type="tel" style="width:100%;padding:10px;margin:6px 0 14px;font-family:inherit;" required>
-      <label>كود الخصم (اختياري):</label>
-      <input id="f-promo" type="text" style="width:100%;padding:10px;margin:6px 0 6px;font-family:inherit;">
-      <p class="note" id="promo-msg" style="color:var(--teal);font-size:14px;min-height:20px;"></p>
-      <button class="btn" type="submit" style="width:100%;">سجّل الطلب</button>
-      <p class="note" id="form-msg"></p>
-    </form>
+  <div class="wrap" style="text-align:center">
+    <p>عندك سؤال أو اقتراح؟ كلمنا على واتساب.</p>
+    <p style="font-size:22px;color:var(--blue);font-weight:700;margin:6px 0">01210252512</p>
+    <p class="note">الدفع فودافون كاش على نفس الرقم.</p>
+    <p style="margin-top:14px"><a class="btn alt" href="https://wa.me/201210252512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%AD%D9%85%D9%91%D9%84%D9%87%D8%A7">واتساب حمّلها</a></p>
   </div>
 </section>
 
 <footer>
-  <p>حمّلها © ٢٠٢٦ — صنع بحب في مصر</p>
-  <p><a href="#faq">الأسئلة الشائعة</a> · <a href="#contact">تواصل</a> · <a href="policies.html">السياسات</a></p>
-<p class="site-nav"><a href="index.html">الرئيسية</a> · <a href="p1.html">كراسة الحروف</a> · <a href="p2.html">الأرقام والعد</a> · <a href="p3.html">التلوين والمهارات</a> · <a href="p7.html">قصة مخصصة</a> · <a href="prompts.html">البرومبتات</a> · <a href="tools.html">أدوات المدرسين</a> · <a href="g1.html">رياضيات أولى</a> · <a href="g2.html">رياضيات تانية</a> · <a href="g3.html">رياضيات تالتة</a> · <a href="g5.html">رياضيات خامسة</a> · <a href="policies.html">السياسات</a></p>
+  <p>حمّلها — منتجات رقمية وخدمات إبداعية. الطلب على واتساب 01210252512 · الدفع فودافون كاش.</p>
+  <p class="note" style="color:#bdbdbd">الأسعار محدّثة يوم 4 ديسمبر 2026.</p>
 </footer>
-
-<script src="main.js"></script>
 </body>
 </html>
