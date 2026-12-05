@@ -538,30 +538,134 @@
     <form id="order-form" class="order-form">
       <label for="f-product">الخدمة أو المنتج:</label>
       <select id="f-product" required>
+        <option value="" data-price="" disabled selected>اختار المنتج...</option>
         <optgroup label="منتجات">
-          <option value="كراسة الحروف العربية" data-price="15">كراسة الحروف العربية — 15 جنيه</option>
-          <option value="حزمة الأرقام والعد" data-price="15">حزمة الأرقام والعد — 15 جنيه</option>
-          <option value="حزمة التلوين والمهارات" data-price="15">حزمة التلوين والمهارات — 15 جنيه</option>
-          <option value="قصة مخصصة باسم وصورة طفلك" data-price="30">قصة مخصصة باسم وصورة طفلك — 30 جنيه</option>
+          <option value="كراسة الحروف العربية" data-id="p1" data-price="15">كراسة الحروف العربية — 15 جنيه</option>
+          <option value="حزمة الأرقام والعد" data-id="p2" data-price="15">حزمة الأرقام والعد — 15 جنيه</option>
+          <option value="حزمة التلوين والمهارات" data-id="p3" data-price="15">حزمة التلوين والمهارات — 15 جنيه</option>
+          <option value="قصة مخصصة باسم وصورة طفلك" data-id="p7" data-price="30">قصة مخصصة باسم وصورة طفلك — 30 جنيه</option>
+        </optgroup>
+        <optgroup label="رياضيات الصف الأول (١٥ جنيه للملف)">
+          <option value="مذكرة شرح رياضيات الصف الأول" data-id="g1sharh" data-price="15">مذكرة شرح رياضيات الصف الأول — 15 جنيه</option>
+          <option value="أوراق عمل رياضيات الصف الأول" data-id="g1ws" data-price="15">أوراق عمل رياضيات الصف الأول — 15 جنيه</option>
+          <option value="بنك أسئلة رياضيات الصف الأول" data-id="g1bank" data-price="15">بنك أسئلة رياضيات الصف الأول — 15 جنيه</option>
+          <option value="مراجعة وامتحانات رياضيات الصف الأول" data-id="g1rev" data-price="15">مراجعة وامتحانات رياضيات الصف الأول — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="رياضيات الصف الثاني (١٥ جنيه للملف)">
+          <option value="مذكرة شرح رياضيات الصف الثاني" data-id="g2sharh" data-price="15">مذكرة شرح رياضيات الصف الثاني — 15 جنيه</option>
+          <option value="أوراق عمل رياضيات الصف الثاني" data-id="g2ws" data-price="15">أوراق عمل رياضيات الصف الثاني — 15 جنيه</option>
+          <option value="بنك أسئلة رياضيات الصف الثاني" data-id="g2bank" data-price="15">بنك أسئلة رياضيات الصف الثاني — 15 جنيه</option>
+          <option value="مراجعة وامتحانات رياضيات الصف الثاني" data-id="g2rev" data-price="15">مراجعة وامتحانات رياضيات الصف الثاني — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="رياضيات الصف الثالث (١٥ جنيه للملف)">
+          <option value="مذكرة شرح رياضيات الصف الثالث" data-id="g3sharh" data-price="15">مذكرة شرح رياضيات الصف الثالث — 15 جنيه</option>
+          <option value="أوراق عمل رياضيات الصف الثالث" data-id="g3ws" data-price="15">أوراق عمل رياضيات الصف الثالث — 15 جنيه</option>
+          <option value="بنك أسئلة رياضيات الصف الثالث" data-id="g3bank" data-price="15">بنك أسئلة رياضيات الصف الثالث — 15 جنيه</option>
+          <option value="مراجعة وامتحانات رياضيات الصف الثالث" data-id="g3rev" data-price="15">مراجعة وامتحانات رياضيات الصف الثالث — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="رياضيات الصف الخامس (١٥ جنيه للملف)">
+          <option value="مذكرة شرح رياضيات الصف الخامس" data-id="g5sharh" data-price="15">مذكرة شرح رياضيات الصف الخامس — 15 جنيه</option>
+          <option value="أوراق عمل رياضيات الصف الخامس" data-id="g5ws" data-price="15">أوراق عمل رياضيات الصف الخامس — 15 جنيه</option>
+          <option value="بنك أسئلة رياضيات الصف الخامس" data-id="g5bank" data-price="15">بنك أسئلة رياضيات الصف الخامس — 15 جنيه</option>
+          <option value="مراجعة وامتحانات رياضيات الصف الخامس" data-id="g5rev" data-price="15">مراجعة وامتحانات رياضيات الصف الخامس — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="Math بالإنجليزي الصف الأول (١٥ جنيه للملف)">
+          <option value="مذكرة شرح Math بالإنجليزي الصف الأول" data-id="eng1sharh" data-price="15">مذكرة شرح Math بالإنجليزي الصف الأول — 15 جنيه</option>
+          <option value="أوراق عمل Math بالإنجليزي الصف الأول" data-id="eng1ws" data-price="15">أوراق عمل Math بالإنجليزي الصف الأول — 15 جنيه</option>
+          <option value="بنك أسئلة Math بالإنجليزي الصف الأول" data-id="eng1bank" data-price="15">بنك أسئلة Math بالإنجليزي الصف الأول — 15 جنيه</option>
+          <option value="مراجعة وامتحانات Math بالإنجليزي الصف الأول" data-id="eng1rev" data-price="15">مراجعة وامتحانات Math بالإنجليزي الصف الأول — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="Math بالإنجليزي الصف الثالث (١٥ جنيه للملف)">
+          <option value="مذكرة شرح Math بالإنجليزي الصف الثالث" data-id="eng3sharh" data-price="15">مذكرة شرح Math بالإنجليزي الصف الثالث — 15 جنيه</option>
+          <option value="أوراق عمل Math بالإنجليزي الصف الثالث" data-id="eng3ws" data-price="15">أوراق عمل Math بالإنجليزي الصف الثالث — 15 جنيه</option>
+          <option value="بنك أسئلة Math بالإنجليزي الصف الثالث" data-id="eng3bank" data-price="15">بنك أسئلة Math بالإنجليزي الصف الثالث — 15 جنيه</option>
+          <option value="مراجعة وامتحانات Math بالإنجليزي الصف الثالث" data-id="eng3rev" data-price="15">مراجعة وامتحانات Math بالإنجليزي الصف الثالث — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="Math بالإنجليزي الصف الخامس (١٥ جنيه للملف)">
+          <option value="مذكرة شرح Math بالإنجليزي الصف الخامس" data-id="eng5sharh" data-price="15">مذكرة شرح Math بالإنجليزي الصف الخامس — 15 جنيه</option>
+          <option value="أوراق عمل Math بالإنجليزي الصف الخامس" data-id="eng5ws" data-price="15">أوراق عمل Math بالإنجليزي الصف الخامس — 15 جنيه</option>
+          <option value="بنك أسئلة Math بالإنجليزي الصف الخامس" data-id="eng5bank" data-price="15">بنك أسئلة Math بالإنجليزي الصف الخامس — 15 جنيه</option>
+          <option value="مراجعة وامتحانات Math بالإنجليزي الصف الخامس" data-id="eng5rev" data-price="15">مراجعة وامتحانات Math بالإنجليزي الصف الخامس — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="لغة عربية الصف الأول (١٥ جنيه للملف)">
+          <option value="مذكرة شرح لغة عربية الصف الأول" data-id="arg1sharh" data-price="15">مذكرة شرح لغة عربية الصف الأول — 15 جنيه</option>
+          <option value="أوراق عمل لغة عربية الصف الأول" data-id="arg1ws" data-price="15">أوراق عمل لغة عربية الصف الأول — 15 جنيه</option>
+          <option value="بنك أسئلة لغة عربية الصف الأول" data-id="arg1bank" data-price="15">بنك أسئلة لغة عربية الصف الأول — 15 جنيه</option>
+          <option value="مراجعة وامتحانات لغة عربية الصف الأول" data-id="arg1rev" data-price="15">مراجعة وامتحانات لغة عربية الصف الأول — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="لغة عربية الصف الثالث (١٥ جنيه للملف)">
+          <option value="مذكرة شرح لغة عربية الصف الثالث" data-id="arg3sharh" data-price="15">مذكرة شرح لغة عربية الصف الثالث — 15 جنيه</option>
+          <option value="أوراق عمل لغة عربية الصف الثالث" data-id="arg3ws" data-price="15">أوراق عمل لغة عربية الصف الثالث — 15 جنيه</option>
+          <option value="بنك أسئلة لغة عربية الصف الثالث" data-id="arg3bank" data-price="15">بنك أسئلة لغة عربية الصف الثالث — 15 جنيه</option>
+          <option value="مراجعة وامتحانات لغة عربية الصف الثالث" data-id="arg3rev" data-price="15">مراجعة وامتحانات لغة عربية الصف الثالث — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="لغة عربية الصف الخامس (١٥ جنيه للملف)">
+          <option value="مذكرة شرح لغة عربية الصف الخامس" data-id="arg5sharh" data-price="15">مذكرة شرح لغة عربية الصف الخامس — 15 جنيه</option>
+          <option value="أوراق عمل لغة عربية الصف الخامس" data-id="arg5ws" data-price="15">أوراق عمل لغة عربية الصف الخامس — 15 جنيه</option>
+          <option value="بنك أسئلة لغة عربية الصف الخامس" data-id="arg5bank" data-price="15">بنك أسئلة لغة عربية الصف الخامس — 15 جنيه</option>
+          <option value="مراجعة وامتحانات لغة عربية الصف الخامس" data-id="arg5rev" data-price="15">مراجعة وامتحانات لغة عربية الصف الخامس — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="اكتشف الصف الأول (١٥ جنيه للملف)">
+          <option value="مذكرة شرح اكتشف الصف الأول" data-id="ikg1sharh" data-price="15">مذكرة شرح اكتشف الصف الأول — 15 جنيه</option>
+          <option value="أوراق عمل اكتشف الصف الأول" data-id="ikg1ws" data-price="15">أوراق عمل اكتشف الصف الأول — 15 جنيه</option>
+          <option value="بنك أسئلة اكتشف الصف الأول" data-id="ikg1bank" data-price="15">بنك أسئلة اكتشف الصف الأول — 15 جنيه</option>
+          <option value="مراجعة وامتحانات اكتشف الصف الأول" data-id="ikg1rev" data-price="15">مراجعة وامتحانات اكتشف الصف الأول — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="علوم الصف الثالث (١٥ جنيه للملف)">
+          <option value="مذكرة شرح علوم الصف الثالث" data-id="scg3sharh" data-price="15">مذكرة شرح علوم الصف الثالث — 15 جنيه</option>
+          <option value="أوراق عمل علوم الصف الثالث" data-id="scg3ws" data-price="15">أوراق عمل علوم الصف الثالث — 15 جنيه</option>
+          <option value="بنك أسئلة علوم الصف الثالث" data-id="scg3bank" data-price="15">بنك أسئلة علوم الصف الثالث — 15 جنيه</option>
+          <option value="مراجعة وامتحانات علوم الصف الثالث" data-id="scg3rev" data-price="15">مراجعة وامتحانات علوم الصف الثالث — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="علوم الصف الخامس (١٥ جنيه للملف)">
+          <option value="مذكرة شرح علوم الصف الخامس" data-id="scg5sharh" data-price="15">مذكرة شرح علوم الصف الخامس — 15 جنيه</option>
+          <option value="أوراق عمل علوم الصف الخامس" data-id="scg5ws" data-price="15">أوراق عمل علوم الصف الخامس — 15 جنيه</option>
+          <option value="بنك أسئلة علوم الصف الخامس" data-id="scg5bank" data-price="15">بنك أسئلة علوم الصف الخامس — 15 جنيه</option>
+          <option value="مراجعة وامتحانات علوم الصف الخامس" data-id="scg5rev" data-price="15">مراجعة وامتحانات علوم الصف الخامس — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="حزم البرومبتات (١٥ جنيه للحزمة)">
+          <option value="برومبتات التسويق" data-id="b1" data-price="15">برومبتات التسويق — 15 جنيه</option>
+          <option value="برومبتات صناعة المحتوى" data-id="b2" data-price="15">برومبتات صناعة المحتوى — 15 جنيه</option>
+          <option value="برومبتات الفريلانسر" data-id="b3" data-price="15">برومبتات الفريلانسر — 15 جنيه</option>
+          <option value="برومبتات المدرسين" data-id="b4" data-price="15">برومبتات المدرسين — 15 جنيه</option>
+          <option value="برومبتات الدكاترة والعيادات" data-id="b5" data-price="15">برومبتات الدكاترة والعيادات — 15 جنيه</option>
+          <option value="برومبتات المهندسين" data-id="b6" data-price="15">برومبتات المهندسين — 15 جنيه</option>
+          <option value="برومبتات العقارات" data-id="b7" data-price="15">برومبتات العقارات — 15 جنيه</option>
+          <option value="برومبتات المطاعم" data-id="b8" data-price="15">برومبتات المطاعم — 15 جنيه</option>
+        </optgroup>
+        <optgroup label="أدوات المدرسين والطلاب (١٥ جنيه للملف)">
+          <option value="أدوات المدرس" data-id="teach" data-price="15">أدوات المدرس — 15 جنيه</option>
+          <option value="ملف إنجاز المعلم" data-id="t1" data-price="15">ملف إنجاز المعلم — 15 جنيه</option>
+          <option value="بنك الأسئلة والامتحانات (أدوات المعلم)" data-id="t2" data-price="15">بنك الأسئلة والامتحانات (أدوات المعلم) — 15 جنيه</option>
+          <option value="شهادات وكروت تعزيز" data-id="t3" data-price="15">شهادات وكروت تعزيز — 15 جنيه</option>
+          <option value="جداول حصص وتخطيط أسبوعي" data-id="t4" data-price="15">جداول حصص وتخطيط أسبوعي — 15 جنيه</option>
+          <option value="مراجعات المرحلة الابتدائية" data-id="t5" data-price="15">مراجعات المرحلة الابتدائية — 15 جنيه</option>
+          <option value="أنشطة الحروف والأرقام" data-id="t6" data-price="15">أنشطة الحروف والأرقام — 15 جنيه</option>
+          <option value="كيت الفريلانسر: الشغل والتنظيم" data-id="kit" data-price="15">كيت الفريلانسر: الشغل والتنظيم — 15 جنيه</option>
+          <option value="بلانرز ومخططات للطباعة" data-id="plan" data-price="15">بلانرز ومخططات للطباعة — 15 جنيه</option>
+          <option value="جدول المراجعة والمذاكرة" data-id="s1" data-price="15">جدول المراجعة والمذاكرة — 15 جنيه</option>
+          <option value="ملخصات وخرائط ذهنية" data-id="s2" data-price="15">ملخصات وخرائط ذهنية — 15 جنيه</option>
+          <option value="كراسة الخط والإملاء" data-id="s3" data-price="15">كراسة الخط والإملاء — 15 جنيه</option>
+          <option value="تدريب الضرب والكسور" data-id="s4" data-price="15">تدريب الضرب والكسور — 15 جنيه</option>
         </optgroup>
         <optgroup label="للمدرسين">
-          <option value="حقيبة المعلم الكاملة" data-price="45">حقيبة المعلم الكاملة — 45 جنيه</option>
-          <option value="مكتبة البرومبتات الكاملة" data-price="45">مكتبة البرومبتات الكاملة — 45 جنيه</option>
+          <option value="حقيبة المعلم الكاملة" data-id="tbundle" data-price="45">حقيبة المعلم الكاملة — 45 جنيه</option>
+          <option value="مكتبة البرومبتات الكاملة" data-id="bpack" data-price="45">مكتبة البرومبتات الكاملة — 45 جنيه</option>
         </optgroup>
         <optgroup label="باكدجات المناهج">
-          <option value="باكدج رياضيات الصف الأول" data-price="45">باكدج رياضيات الصف الأول — 45 جنيه</option>
-          <option value="باكدج رياضيات الصف الثاني" data-price="45">باكدج رياضيات الصف الثاني — 45 جنيه</option>
-          <option value="باكدج رياضيات الصف الثالث" data-price="45">باكدج رياضيات الصف الثالث — 45 جنيه</option>
-          <option value="باكدج رياضيات الصف الخامس" data-price="45">باكدج رياضيات الصف الخامس — 45 جنيه</option>
-          <option value="باكدج لغة عربية الصف الأول" data-price="45">باكدج لغة عربية الصف الأول — 45 جنيه</option>
-          <option value="باكدج لغة عربية الصف الثالث" data-price="45">باكدج لغة عربية الصف الثالث — 45 جنيه</option>
-          <option value="باكدج لغة عربية الصف الخامس" data-price="45">باكدج لغة عربية الصف الخامس — 45 جنيه</option>
-          <option value="باكدج علوم الصف الثالث" data-price="45">باكدج علوم الصف الثالث — 45 جنيه</option>
-          <option value="باكدج علوم الصف الخامس" data-price="45">باكدج علوم الصف الخامس — 45 جنيه</option>
-          <option value="باكدج اكتشف الصف الأول" data-price="45">باكدج اكتشف الصف الأول — 45 جنيه</option>
-          <option value="باكدج Math بالإنجليزي الصف الأول" data-price="45">باكدج Math بالإنجليزي الصف الأول — 45 جنيه</option>
-          <option value="باكدج Math بالإنجليزي الصف الثالث" data-price="45">باكدج Math بالإنجليزي الصف الثالث — 45 جنيه</option>
-          <option value="باكدج Math بالإنجليزي الصف الخامس" data-price="45">باكدج Math بالإنجليزي الصف الخامس — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الأول" data-id="g1pack" data-price="45">باكدج رياضيات الصف الأول — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الثاني" data-id="g2pack" data-price="45">باكدج رياضيات الصف الثاني — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الثالث" data-id="g3pack" data-price="45">باكدج رياضيات الصف الثالث — 45 جنيه</option>
+          <option value="باكدج رياضيات الصف الخامس" data-id="g5pack" data-price="45">باكدج رياضيات الصف الخامس — 45 جنيه</option>
+          <option value="باكدج لغة عربية الصف الأول" data-id="arg1pack" data-price="45">باكدج لغة عربية الصف الأول — 45 جنيه</option>
+          <option value="باكدج لغة عربية الصف الثالث" data-id="arg3pack" data-price="45">باكدج لغة عربية الصف الثالث — 45 جنيه</option>
+          <option value="باكدج لغة عربية الصف الخامس" data-id="arg5pack" data-price="45">باكدج لغة عربية الصف الخامس — 45 جنيه</option>
+          <option value="باكدج علوم الصف الثالث" data-id="scg3pack" data-price="45">باكدج علوم الصف الثالث — 45 جنيه</option>
+          <option value="باكدج علوم الصف الخامس" data-id="scg5pack" data-price="45">باكدج علوم الصف الخامس — 45 جنيه</option>
+          <option value="باكدج اكتشف الصف الأول" data-id="ikg1pack" data-price="45">باكدج اكتشف الصف الأول — 45 جنيه</option>
+          <option value="باكدج Math بالإنجليزي الصف الأول" data-id="eng1pack" data-price="45">باكدج Math بالإنجليزي الصف الأول — 45 جنيه</option>
+          <option value="باكدج Math بالإنجليزي الصف الثالث" data-id="eng3pack" data-price="45">باكدج Math بالإنجليزي الصف الثالث — 45 جنيه</option>
+          <option value="باكدج Math بالإنجليزي الصف الخامس" data-id="eng5pack" data-price="45">باكدج Math بالإنجليزي الصف الخامس — 45 جنيه</option>
         </optgroup>
         <optgroup label="خدماتنا الجديدة">
           <option value="تفريغ صوت أو فيديو لمكتوب" data-price="10">تفريغ صوت أو فيديو لمكتوب — 10 جنيه</option>
@@ -697,6 +801,15 @@
   var msg = document.getElementById('form-msg');
   function toggleP7() { p7.style.display = select.value.indexOf('قصة مخصصة') === 0 ? 'block' : 'none'; }
   select.addEventListener('change', toggleP7);
+  (function () {
+    var q = new URLSearchParams(location.search).get('p');
+    if (!q) return;
+    var opts = select.options;
+    for (var k = 0; k < opts.length; k++) {
+      if (opts[k].getAttribute('data-id') === q) { select.selectedIndex = k; break; }
+    }
+    toggleP7();
+  })();
   toggleP7();
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -707,6 +820,7 @@
     var price = opt.getAttribute('data-price') || '';
     var lines = ['طلب جديد من موقع حمّلها'];
     lines.push('الخدمة: ' + opt.text.split(' — ')[0]);
+    var pid = opt.getAttribute('data-id'); if (pid) lines.push('كود المنتج: ' + pid);
     lines.push('السعر: ' + (price === 'حسب الاتفاق' ? 'حسب الاتفاق' : price + ' جنيه'));
     lines.push('الاسم: ' + name);
     lines.push('واتساب: ' + phone);
