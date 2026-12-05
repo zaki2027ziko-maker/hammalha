@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="assets/logo.png">
 <title>قصة مخصصة باسم وصورة طفلك | حمّلها</title>
 <meta name="description" content="قصة أطفال مخصصة: ابنك أو بنتك هو بطل القصة بشكله الحقيقي. اختار الستايل والثيم، ابعت الصور، واستلم قصة PDF جاهزة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +45,7 @@
       </ul>
       <div class="price" style="font-size: 26px;">30 جنيه</div>
       <p style="color:var(--gray); margin: 6px 0 18px;">قصة واحدة مخصصة · بنتفق على وقت التسليم معاك على واتساب</p>
-      <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7">اطلب القصة</a>
+      <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7" aria-disabled="true">اطلب القصة</a>
     </div>
   </div>
 </section>
@@ -83,12 +84,27 @@
 (function(){
   var cb=document.getElementById('p7-consent');
   var btns=[].slice.call(document.querySelectorAll('.p7-gated'));
+  var toast=document.createElement('div');
+  toast.setAttribute('role','alert');
+  toast.textContent='لازم توافق على الإقرار الأول عشان تقدر تطلب القصة.';
+  toast.style.cssText='position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#B42318;color:#fff;font-weight:700;font-size:15px;padding:12px 18px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.25);display:none;z-index:9999;max-width:90vw;text-align:center;line-height:1.6;font-family:inherit';
+  document.body.appendChild(toast);
+  var tId=null;
+  function warn(e){
+    if(cb.checked) return;
+    e.preventDefault(); e.stopPropagation();
+    toast.style.display='block';
+    clearTimeout(tId); tId=setTimeout(function(){toast.style.display='none';},4000);
+    var c=document.getElementById('consent');
+    if(c){ c.scrollIntoView({behavior:'smooth',block:'center'}); }
+  }
   function upd(){
     btns.forEach(function(b){
-      if(cb.checked){ b.style.opacity='1'; b.style.pointerEvents='auto'; b.removeAttribute('aria-disabled'); b.setAttribute('href','index.html?p=p7#order'); }
-      else { b.style.opacity='.45'; b.style.pointerEvents='none'; b.setAttribute('aria-disabled','true'); b.removeAttribute('href'); }
+      if(cb.checked){ b.style.opacity='1'; b.style.cursor='pointer'; b.removeAttribute('aria-disabled'); b.removeAttribute('tabindex'); b.setAttribute('href','index.html?p=p7#order'); }
+      else { b.style.opacity='.45'; b.style.cursor='not-allowed'; b.setAttribute('aria-disabled','true'); b.setAttribute('tabindex','-1'); b.removeAttribute('href'); }
     });
   }
+  btns.forEach(function(b){ b.addEventListener('click', warn); });
   cb.addEventListener('change',upd); upd();
 })();
 </script>
@@ -96,7 +112,7 @@
 <section>
   <div class="wrap" style="text-align:center; padding: 20px 0 60px;">
     <p>هدية مثالية لعيد ميلاد أو مناسبة — لطفلك أو لحد من العيلة، هيفتكر إنه كان بطل قصة حقيقية.</p>
-    <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7">اطلب القصة — 30 جنيه</a>
+    <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7" aria-disabled="true">اطلب القصة — 30 جنيه</a>
   </div>
 </section>
 
