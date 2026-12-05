@@ -85,7 +85,7 @@
   var btns=[].slice.call(document.querySelectorAll('.p7-gated'));
   function upd(){
     btns.forEach(function(b){
-      if(cb.checked){ b.style.opacity='1'; b.style.pointerEvents='auto'; b.removeAttribute('aria-disabled'); b.setAttribute('href','index.html#order'); }
+      if(cb.checked){ b.style.opacity='1'; b.style.pointerEvents='auto'; b.removeAttribute('aria-disabled'); b.setAttribute('href','index.html?p=p7#order'); }
       else { b.style.opacity='.45'; b.style.pointerEvents='none'; b.setAttribute('aria-disabled','true'); b.removeAttribute('href'); }
     });
   }
