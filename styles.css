@@ -80,3 +80,6 @@ footer a { color: var(--yellow); text-decoration: none; }
 .brandwrap { display: flex; flex-direction: column; align-items: flex-start; }
 .brandwrap .tagline { font-size: 12px; color: var(--gray); margin-top: 2px; line-height: 1.25; }
 @media (max-width: 700px) { .brandwrap { align-items: center; } .brandwrap .tagline { font-size: 11px; } }
+
+section h1.page-h { text-align:center; font-size:27px; margin-bottom:8px; }
+@media (max-width: 700px) { section h1.page-h { font-size:22px; } }
