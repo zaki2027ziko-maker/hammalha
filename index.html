@@ -861,5 +861,31 @@
   <p style="font-size:14px;line-height:1.8;margin:10px 0 0">مواد تعليمية مستقلة غير تابعة لوزارة التربية والتعليم.</p>
   <p class="note" style="color:#bdbdbd">الأسعار محدّثة يوم ٤ ديسمبر ٢٠٢٦.</p>
 </footer>
+
+<script>
+(function(){
+  var sel=document.getElementById('f-product'); if(!sel) return;
+  var form=document.getElementById('order-form'); if(!form) return;
+  var groups=[].slice.call(sel.querySelectorAll('optgroup')); if(groups.length<2) return;
+  var box=document.createElement('div'); box.style.marginBottom='12px';
+  var lab=document.createElement('label'); lab.setAttribute('for','f-cat'); lab.textContent='القسم:';
+  var cat=document.createElement('select'); cat.id='f-cat';
+  var o0=document.createElement('option'); o0.value=''; o0.textContent='كل الأقسام'; cat.appendChild(o0);
+  groups.forEach(function(g,i){ var o=document.createElement('option'); o.value=String(i); o.textContent=g.label; cat.appendChild(o); });
+  box.appendChild(lab); box.appendChild(cat);
+  form.insertBefore(box, form.firstElementChild);
+  function apply(){
+    var v=cat.value;
+    groups.forEach(function(g,i){
+      var show=(v===''||String(i)===v);
+      g.disabled=!show; g.style.display=show?'':'none';
+      [].slice.call(g.children).forEach(function(op){ op.hidden=!show; });
+    });
+    var cur=sel.options[sel.selectedIndex];
+    if(cur && cur.hidden){ sel.selectedIndex=0; sel.dispatchEvent(new Event('change')); }
+  }
+  cat.addEventListener('change', apply);
+})();
+</script>
 </body>
 </html>
