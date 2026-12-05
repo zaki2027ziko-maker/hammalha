@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="sale-bar" style="background:#0F766E;color:#fff;text-align:center;padding:10px 12px;font-weight:700;font-size:16px;line-height:1.6;">منتجات من 15 جنيه — والطلب على واتساب</div>
+<div class="sale-bar" style="background:#0F766E;color:#fff;text-align:center;padding:10px 12px;font-weight:700;font-size:16px;line-height:1.6;">منتجات من ١٥ جنيه — والطلب على واتساب</div>
 
 <header>
   <div class="wrap">
@@ -43,9 +43,9 @@
         <li>الصور في القصة مصنوعة بالذكاء الاصطناعي من الصور اللي تبعتلها</li>
         <li>صور أولادك بتتستخدم لقصتهم بس، ومش بتتنشر ولا بتتشارك مع حد، وبتتحذف من عندنا بعد التسليم بـ٣٠ يوم</li>
       </ul>
-      <div class="price" style="font-size: 26px;">30 جنيه</div>
+      <div class="price" style="font-size: 26px;">٣٠ جنيه</div>
       <p style="color:var(--gray); margin: 6px 0 18px;">قصة مخصصة · بنتفق على وقت التسليم على واتساب</p>
-      <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7" aria-disabled="true">اطلب القصة</a>
+      <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7">اطلب القصة</a>
     </div>
   </div>
 </section>
@@ -101,7 +101,7 @@
   function upd(){
     btns.forEach(function(b){
       if(cb.checked){ b.style.opacity='1'; b.style.cursor='pointer'; b.removeAttribute('aria-disabled'); b.removeAttribute('tabindex'); b.setAttribute('href','index.html?p=p7#order'); }
-      else { b.style.opacity='.45'; b.style.cursor='not-allowed'; b.setAttribute('aria-disabled','true'); b.setAttribute('tabindex','-1'); b.removeAttribute('href'); }
+      else { b.style.opacity='1'; b.style.cursor='pointer'; b.removeAttribute('aria-disabled'); b.removeAttribute('tabindex'); b.setAttribute('href','index.html?p=p7#order'); }
     });
   }
   btns.forEach(function(b){ b.addEventListener('click', warn); });
@@ -112,7 +112,7 @@
 <section>
   <div class="wrap" style="text-align:center; padding: 20px 0 60px;">
     <p>هدية مثالية لعيد ميلاد أو مناسبة — لطفلك أو لحد من العيلة، هيفتكر إنه كان بطل قصة حقيقية.</p>
-    <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7" aria-disabled="true">اطلب القصة — 30 جنيه</a>
+    <a class="btn p7-gated" href="index.html?p=p7#order" data-product="p7">اطلب القصة — ٣٠ جنيه</a>
   </div>
 </section>
 
