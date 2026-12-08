@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zaki2027ziko-maker.github.io/hammalha/sitemap.xml
