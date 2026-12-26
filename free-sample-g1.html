@@ -31,6 +31,13 @@ p.lead{font-size:17px;color:#3b514d;margin:0 0 18px}
 .q b{color:#0F766E}
 .blank{display:inline-block;min-width:58px;border-bottom:2px dotted #8fb8b1;height:22px;vertical-align:-4px}
 .shapes{font-size:22px;letter-spacing:6px;margin:0 0 6px}
+
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 4px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 26px;margin:6px 0 4px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:6px 0 4px}
+.cell{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fcfdfc}
+.cell .shapes{margin:0 0 8px}
+.cell .q{margin:0;font-size:18px}
 .answers{margin-top:22px;border-top:1px dashed var(--line);padding-top:14px}
 .answers summary{cursor:pointer;font-weight:700;color:var(--g)}
 .answers ol{margin:10px 0 0;padding-inline-start:22px;font-size:16px}
@@ -38,6 +45,7 @@ footer{padding:20px 0 50px;color:#6b7f7a;font-size:14px;text-align:center}
 footer a{color:var(--g)}
 @media print{
  body{background:#fff}
+ .cell{background:#fff}
  header,.noprint,footer{display:none!important}
  .wrap{max-width:none;padding:0}
  .sheet{border:0;border-radius:0;padding:0;margin:0}
@@ -58,27 +66,41 @@ footer a{color:var(--g)}
   <div class="head-row"><span>الاسم: ................................</span><span>الفصل: ................</span><span>التاريخ: ................</span></div>
 
   <h3>١) عُدّ الأشكال واكتب العدد</h3>
-  <p class="shapes">🔵 🔵 🔵</p>
-  <p class="q">العدد: <span class="blank"></span></p>
-  <p class="shapes">⭐ ⭐ ⭐ ⭐ ⭐</p>
-  <p class="q">العدد: <span class="blank"></span></p>
-  <p class="shapes">🟩 🟩</p>
-  <p class="q">العدد: <span class="blank"></span></p>
+  <div class="g3">
+    <div class="cell"><p class="shapes">🔵 🔵 🔵</p><p class="q">العدد: <span class="blank"></span></p></div>
+    <div class="cell"><p class="shapes">⭐ ⭐ ⭐ ⭐ ⭐</p><p class="q">العدد: <span class="blank"></span></p></div>
+    <div class="cell"><p class="shapes">🟩 🟩</p><p class="q">العدد: <span class="blank"></span></p></div>
+  </div>
 
   <h3>٢) أكمل المتتابعة</h3>
-  <p class="q">١ &nbsp; ٢ &nbsp; ٣ &nbsp; <span class="blank"></span> &nbsp; ٥</p>
-  <p class="q">١٠ &nbsp; ٩ &nbsp; ٨ &nbsp; <span class="blank"></span> &nbsp; ٦</p>
+  <div class="g2">
+    <p class="q">١ &nbsp; ٢ &nbsp; ٣ &nbsp; <span class="blank"></span> &nbsp; ٥</p>
+    <p class="q">١٠ &nbsp; ٩ &nbsp; ٨ &nbsp; <span class="blank"></span> &nbsp; ٦</p>
+  </div>
 
   <h3>٣) اجمع</h3>
-  <p class="q">٣ + ٢ = <span class="blank"></span> &nbsp;&nbsp;&nbsp; ٥ + ٤ = <span class="blank"></span></p>
-  <p class="q">١ + ٦ = <span class="blank"></span> &nbsp;&nbsp;&nbsp; ٢ + ٢ = <span class="blank"></span></p>
+  <div class="g2">
+    <p class="q">٣ + ٢ = <span class="blank"></span></p>
+    <p class="q">٥ + ٤ = <span class="blank"></span></p>
+    <p class="q">١ + ٦ = <span class="blank"></span></p>
+    <p class="q">٢ + ٢ = <span class="blank"></span></p>
+  </div>
 
   <h3>٤) اطرح</h3>
-  <p class="q">٧ − ٣ = <span class="blank"></span> &nbsp;&nbsp;&nbsp; ٩ − ٥ = <span class="blank"></span></p>
-  <p class="q">٤ − ١ = <span class="blank"></span> &nbsp;&nbsp;&nbsp; ٦ − ٦ = <span class="blank"></span></p>
+  <div class="g2">
+    <p class="q">٧ − ٣ = <span class="blank"></span></p>
+    <p class="q">٩ − ٥ = <span class="blank"></span></p>
+    <p class="q">٤ − ١ = <span class="blank"></span></p>
+    <p class="q">٦ − ٦ = <span class="blank"></span></p>
+  </div>
 
   <h3>٥) ضع العلامة المناسبة (&gt; أو &lt; أو =)</h3>
-  <p class="q">٦ <span class="blank"></span> ٤ &nbsp;&nbsp;&nbsp; ٣ <span class="blank"></span> ٣ &nbsp;&nbsp;&nbsp; ٨ <span class="blank"></span> ٩ &nbsp;&nbsp;&nbsp; ٥ <span class="blank"></span> ٧</p>
+  <div class="g4">
+    <p class="q">٦ <span class="blank"></span> ٤</p>
+    <p class="q">٣ <span class="blank"></span> ٣</p>
+    <p class="q">٨ <span class="blank"></span> ٩</p>
+    <p class="q">٥ <span class="blank"></span> ٧</p>
+  </div>
 
   <h3>٦) مسألة</h3>
   <p class="q">مع مريم <b>٤</b> أقلام، وأعطتها أمها <b>قلمين</b>. كام قلم بقى معاها؟</p>
