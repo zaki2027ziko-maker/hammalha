@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<script data-goatcounter="https://hammalha.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="assets/logo.png">
@@ -1370,6 +1371,20 @@
       if (th) lines.push('ثيم القصة: ' + th);
       lines.push('إقرار الصور: موافق — الصور بتاعتي أو لطفل أنا ولي أمره، وتتحذف بعد التسليم بـ٣٠ يوم');
     }
+    try {
+      var evPath = 'order-' + (pid || 'service');
+      var evTitle = 'طلب: ' + opt.text.split(' — ')[0];
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: evPath, title: evTitle, event: true });
+      } else {
+        fetch('https://hammalha.goatcounter.com/count', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ p: evPath, t: evTitle, e: true }),
+          keepalive: true
+        }).catch(function () {});
+      }
+    } catch (err) {}
     msg.textContent = 'بنفتح واتساب برسالة فيها طلبك — ابعت الرسالة وهنأكد معاك.';
     window.open(WA + encodeURIComponent(lines.join('\n')), '_blank');
   });
