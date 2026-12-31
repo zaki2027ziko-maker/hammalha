@@ -1499,5 +1499,20 @@
   cat.addEventListener('change', apply);
 })();
 </script>
+<script>
+(function () {
+  function jump() {
+    if (location.hash !== '#order') return;
+    var el = document.getElementById('order');
+    if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' });
+  }
+  // بعد ما كل الصور تتحمل، التخطيط بيبقى نهائي
+  window.addEventListener('load', function () { setTimeout(jump, 50); });
+  // لو الزائر داس الزرار وهو في نفس الصفحة
+  window.addEventListener('hashchange', function () { setTimeout(jump, 50); });
+  // أمان: لو حاجة تحمّلت متأخر
+  setTimeout(jump, 1200);
+})();
+</script>
 </body>
 </html>
