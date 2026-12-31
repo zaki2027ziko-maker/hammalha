@@ -1164,6 +1164,7 @@
 <section id="order">
   <h2>اطلب دلوقتي</h2>
   <p class="sub">اختار الخدمة واكتب اسمك ورقم واتسابك، وهنبعتلك الطلب على واتساب لتأكيد الدفع والتسليم، عادة في نفس اليوم</p>
+  <p style="background:#FBF6EC;border:1px solid #E8DFC8;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-weight:700;color:#0E5A45;text-align:center">هيوصلك الملف على واتساب بعد التأكيد — الدفع عند التسليم</p>
   <div class="wrap" style="max-width:560px">
     <form id="order-form" class="order-form">
       <label for="f-product">الخدمة أو المنتج:</label>
@@ -1367,6 +1368,21 @@
     toggleP7();
   })();
   toggleP7();
+  (function () {
+    var f = document.getElementById('order-form');
+    if (!f || !('IntersectionObserver' in window)) return;
+    var sent = false;
+    new IntersectionObserver(function (ents) {
+      ents.forEach(function (en) {
+        if (en.isIntersecting && !sent) {
+          sent = true;
+          var p = 'form-open', t = 'فتح الفورم';
+          if (window.goatcounter && window.goatcounter.count) { window.goatcounter.count({ path: p, title: t, event: true }); }
+          else { fetch('https://hammalha.goatcounter.com/count', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ p: p, t: t, e: true }), keepalive: true }).catch(function () {}); }
+        }
+      });
+    }, { threshold: 0.5 }).observe(f);
+  })();
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var name = document.getElementById('f-name').value.trim();
@@ -1404,8 +1420,10 @@
         }).catch(function () {});
       }
     } catch (err) {}
-    msg.textContent = 'بنفتح واتساب برسالة فيها طلبك — ابعت الرسالة وهنأكد معاك.';
-    window.open(WA + encodeURIComponent(lines.join('\n')), '_blank');
+    var waUrl = WA + encodeURIComponent(lines.join('\n'));
+    msg.innerHTML = '<div style="background:#0E5A45;color:#fff;border-radius:12px;padding:14px;margin-top:12px;text-align:center;font-weight:700;line-height:1.8">تم — طلبك جاهز.<br>افتح واتساب وابعت الرسالة عشان نأكد.</div>'
+      + '<a class="btn" style="display:block;margin-top:10px;text-align:center" href="' + waUrl + '" target="_blank" rel="noopener">افتح واتساب وابعت الرسالة</a>';
+    window.open(waUrl, '_blank');
   });
 })();
 </script>
