@@ -1425,6 +1425,7 @@
 <script>
 (function () {
   var WA = 'https://wa.me/201210252512?text=';
+  var SHEET_POST = '';   // Apps Script web app URL — يتحدد بعد الـdeploy
   var form = document.getElementById('order-form');
   var select = document.getElementById('f-product');
   var p7 = document.getElementById('p7-fields');
@@ -1463,9 +1464,11 @@
     if (!name || !phone) { msg.textContent = 'من فضلك املأ الاسم ورقم الواتساب.'; return; }
     var opt = select.options[select.selectedIndex];
     var price = opt.getAttribute('data-price') || '';
+    var pid = opt.getAttribute('data-id') || '';
+    var product = opt.text.split(' — ')[0];
     var lines = ['طلب جديد من موقع حمّلها'];
-    lines.push('الخدمة: ' + opt.text.split(' — ')[0]);
-    var pid = opt.getAttribute('data-id'); if (pid) lines.push('كود المنتج: ' + pid);
+    lines.push('الخدمة: ' + product);
+    if (pid) lines.push('كود المنتج: ' + pid);
     lines.push('السعر: ' + (/^[0-9]+$/.test(price) ? price + ' جنيه' : 'اطلب عرض سعر'));
     lines.push('الاسم: ' + name);
     lines.push('واتساب: ' + phone);
@@ -1479,9 +1482,36 @@
       if (th) lines.push('ثيم القصة: ' + th);
       lines.push('إقرار الصور: موافق — الصور بتاعتي أو لطفل أنا ولي أمره، وتتحذف بعد التسليم بـ٣٠ يوم');
     }
+    var waUrl = WA + encodeURIComponent(lines.join('\n'));
+
+    // ١) فتح واتساب فورًا — جوه نفس الضغطة وقبل أي await
+    var win = null;
+    try { win = window.open(waUrl, '_blank'); } catch (err) {}
+
+    // ٢) تسجيل الطلب في الشيت (من غير await)
+    var logged = false;
+    if (SHEET_POST) {
+      logged = true;
+      try {
+        fetch(SHEET_POST, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            product: product, pid: pid, price: price, name: name, phone: phone,
+            promo: promo,
+            page: location.pathname + location.search,
+            utm: new URLSearchParams(location.search).get('utm_campaign') || ''
+          }),
+          keepalive: true
+        }).catch(function () {});
+      } catch (err) {}
+    }
+
+    // ٣) حدث الكامبين
     try {
       var evPath = 'order-' + (pid || 'service');
-      var evTitle = 'طلب: ' + opt.text.split(' — ')[0];
+      var evTitle = 'طلب: ' + product;
       if (window.goatcounter && window.goatcounter.count) {
         window.goatcounter.count({ path: evPath, title: evTitle, event: true });
       } else {
@@ -1493,10 +1523,15 @@
         }).catch(function () {});
       }
     } catch (err) {}
-    var waUrl = WA + encodeURIComponent(lines.join('\n'));
-    msg.innerHTML = '<div style="background:#0E5A45;color:#fff;border-radius:12px;padding:14px;margin-top:12px;text-align:center;font-weight:700;line-height:1.8">تم — طلبك جاهز.<br>افتح واتساب وابعت الرسالة عشان نأكد.</div>'
-      + '<a class="btn" style="display:block;margin-top:10px;text-align:center" href="' + waUrl + '" target="_blank" rel="noopener">افتح واتساب وابعت الرسالة</a>';
-    window.open(waUrl, '_blank');
+
+    // ٤) تأكيد — والزرار احتياطي لو المتصفح قفل النافذة
+    var head = logged ? 'تم — طلبك اتسجل.' : 'تم — طلبك جاهز.';
+    msg.innerHTML =
+      '<div style="background:#0E5A45;color:#fff;border-radius:12px;padding:14px;margin-top:12px;text-align:center;font-weight:700;line-height:1.8">' +
+      head + '<br>واتساب فتح في تاب جديد — دوس «إرسال» جوه واتساب وخلاص.' +
+      '<br><a href="' + waUrl + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:10px;background:#fff;color:#0E5A45;border-radius:10px;padding:10px 18px;text-decoration:none;font-weight:700">واتساب مفتحش؟ دوس هنا</a>' +
+      '</div>';
+    if (!win) { try { window.location.href = waUrl; } catch (err) {} }
   });
 })();
 </script>
